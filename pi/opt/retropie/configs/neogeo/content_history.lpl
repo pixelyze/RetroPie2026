@@ -8,7 +8,7 @@
   "sort_mode": 2,
   "items": [
     {
-      "path": "/home/pi/RetroPie/roms/neogeo/preisle2.zip",
+      "path": "/home/pi/RetroPie/roms/neogeo/goalx3.zip",
       "label": "",
       "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
       "core_name": "FinalBurn Neo",
@@ -16,7 +16,7 @@
       "db_name": ""
     },
     {
-      "path": "/home/pi/RetroPie/roms/neogeo/goalx3.zip",
+      "path": "/home/pi/RetroPie/roms/neogeo/preisle2.zip",
       "label": "",
       "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
       "core_name": "FinalBurn Neo",

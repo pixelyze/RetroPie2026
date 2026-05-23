@@ -8,6 +8,102 @@
   "sort_mode": 2,
   "items": [
     {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/deathsml.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/batsugun.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/pinkswts.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/outzone.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/dogyuun.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/ddp3.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/dfkbl.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/ddonpach.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/dsmbl.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/alcon.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toaplan_cave_stg/akatana.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/mame/toki.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
       "path": "/home/pi/RetroPie/roms/arcade/cps3/jojoba.zip",
       "label": "",
       "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",

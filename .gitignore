@@ -48,7 +48,13 @@ __pycache__/
 runcommand.log
 es_log.txt
 
-# Auto-generated metadata (don't commit, re-scrape on demand if needed)
-gamelist.xml
+# Auto-generated artwork (regeneratable via re-scrape)
 downloaded_images/
-images/
+
+# Auto-scraped gamelists are ignored EXCEPT those we curated manually (FR translations)
+gamelist.xml
+!pi/home/pi/RetroPie/roms/arcade/gamelist.xml
+!pi/home/pi/RetroPie/roms/neogeo/gamelist.xml
+
+# Big covers folder (would bloat repo) — kept locally only
+pi/home/pi/RetroPie/roms/*/images/

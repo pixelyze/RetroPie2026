@@ -1,0 +1,1248 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./cps1/1941.zip</path>
+		<name>1941: Counter Attack</name>
+		<desc>Suite de 1942 et 1943, 1941: Counter Attack est un shoot'em up à scrolling vertical de Capcom. Pilote un P-38 Lightning ou un Mosquito Mk IV à travers 6 stages historiques. Power-ups d'armes, bonus pour les loopings non utilisés en fin de stage, et énormes boss aériens. Premier shmup à donner +1 au score à chaque continue utilisé.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/1941-image.png</image>
+		<releasedate>19900201T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/dino.zip</path>
+		<name>Cadillacs and Dinosaurs</name>
+		<desc>Beat'em up basé sur la BD Cadillacs and Dinosaurs de Mark Schultz, jouable à 3. Dans un futur où les dinosaures sont revenus, Jack, Hannah, Mustapha ou Mess défoncent les Black Marketeers à coups de poings, d'armes ramassables ou en chevauchant des dinosaures. La Cadillac à conduire dans certains niveaux est culte.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/dino-image.png</image>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>3</players>
+	</game>
+	<game>
+		<path>./cps1/captcomm.zip</path>
+		<name>Captain Commando</name>
+		<desc>Beat'em up emblématique de Capcom jouable à 4. Aux commandes de Captain Commando, du Ninja Commando, de Mack the Knife ou du Baby Head (bébé pilotant un robot), nettoie un futur dystopique des griffes du gang Genocide. Coups spéciaux, armes ramassables (épées laser, blasters), combats d'équipe spectaculaires.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/captcomm-image.png</image>
+		<releasedate>19910928T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>4</players>
+	</game>
+	<game>
+		<path>./cps1/cawing.zip</path>
+		<name>Carrier Air Wing</name>
+		<desc>Shoot'em up à scrolling horizontal Capcom. Pilote un de trois chasseurs depuis un porte-avions à travers 10 stages dans les années 90 — guerres au Moyen-Orient, désert, jungle, océan. Chaque chasseur a une jauge de carburant qui se vide avec le temps et chaque dégât subi. Achète armes et appareils entre les missions.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/cawing-image.png</image>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/dynwar.zip</path>
+		<name>Dynasty Wars</name>
+		<desc>Hack'n slash à scrolling latéral sur fond de Trois Royaumes chinois. Choisis un des 4 généraux légendaires (Liu Bei, Guan Yu, Zhang Fei, Zhao Yun), monte à cheval et taille en pièces les rebelles des Turbans Jaunes pour finalement vaincre le tyran Dong Zhuo. Jusqu'à 2 joueurs.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/dynwar-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/ffight.zip</path>
+		<name>Final Fight</name>
+		<desc>Le beat'em up qui a défini le genre. Jusqu'à deux joueurs incarnent Guy (rapide), Cody (équilibré) ou Mike Haggar (puissant, maire de Metro City) partis sauver Jessica des Mad Gear. 6 rounds + 2 bonus rounds traversant les Slums, le métro et autres quartiers de Metro City, chacun terminé par un boss unique (Damnd, Sodom, Abigail). Le mètre étalon du genre.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ffight-image.png</image>
+		<releasedate>19891201T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/forgottn.zip</path>
+		<name>Forgotten Worlds</name>
+		<desc>Premier jeu CPS1 de Capcom. Shoot'em up à scrolling horizontal avec un Nameless One humanoïde flottant équipé d'une arme rotative à 360° — la borne avait un stick rotatif pour viser dans toutes les directions. Récupère ta planète des aliens qui l'ont dévastée. Améliore tes armes en boutique entre les niveaux.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/forgottn-image.png</image>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/ghouls.zip</path>
+		<name>Ghouls'n Ghosts</name>
+		<desc>Suite directe de Ghosts'n Goblins. Trois ans après le premier, le chevalier Arthur affronte à nouveau les créatures du Demon World qui ont tué sa bien-aimée Genever. Armures bonus (or, magique), armes variées (lance, dague, hache, torche), une difficulté brutale — il faut finir le jeu deux fois pour voir la vraie fin. Légendaire.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ghouls-image.png</image>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/knights.zip</path>
+		<name>Knights of the Round</name>
+		<desc>Beat'em up médiéval Capcom jouable à 3, librement inspiré de la légende arthurienne. Incarne Arthur, Lancelot ou Perceval pour délivrer Camelot du chevalier noir. Système de blocage et de parade, montures à cheval, et progression XP qui débloque automatiquement de meilleures armes et armures.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/knights-image.png</image>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>3</players>
+	</game>
+	<game>
+		<path>./cps1/msword.zip</path>
+		<name>Magic Sword: Heroic Fantasy</name>
+		<desc>Platformer-action vertical où tu gravis les 50 étages de la Dragon Keep pour vaincre le seigneur des ténèbres Drokmar et son Black Orb. Le héros recrute en route 8 compagnons aux compétences variées (mage, ninja, prêtre, lézard...). Armes améliorables, magies. Deux fins : détruire le Black Orb ou le récupérer pour devenir le nouveau Dark Lord.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/msword-image.png</image>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/megaman.zip</path>
+		<name>Mega Man: The Power Battle</name>
+		<desc>Mode boss-rush adapté de la série Mega Man classique : tu zappes les éléments de plateforme et n'affronte que les boss en succession. Choisis Mega Man, Proto Man ou Bass, sélectionne une des trois sagas (MM1-2, 3-4-5-6, ou 7) et enchaîne les Robot Masters. Parfait en versus deux joueurs.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/megaman-image.png</image>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Vs Co-op</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/mtwins.zip</path>
+		<name>Mega Twins</name>
+		<desc>Platformer-action mignon et coloré de Capcom (Chiki Chiki Boys au Japon), jouable à deux. Les princes jumeaux d'Alurea, seuls survivants après l'attaque d'un monstre, partent à la recherche de la pierre légendaire Dragon Blue Eyes pour restaurer leur royaume. Magies achetables (feu/glace/foudre), direction artistique chibi.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mtwins-image.png</image>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/mercs.zip</path>
+		<name>Mercs</name>
+		<desc>Suite spirituelle de Commando, shoot'em up vu de dessus de Capcom à 3 joueurs. Sauvez l'ex-président américain enlevé par des révolutionnaires en Afrique centrale. Armes upgradeables, véhicules pilotables (jeeps, motos, tanks), grenades, gros boss. Rythme effréné et excellent level design.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mercs-image.png</image>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>3</players>
+	</game>
+	<game>
+		<path>./cps1/mbombrd.zip</path>
+		<name>Muscle Bomber Duo : Ultimate Team Battle</name>
+		<desc>Suite de Slam Masters. Combat de catch en équipes de 2 (tag-team) avec 10 catcheurs aux styles très différents. Prises complexes, sortie hors du ring, objets utilisables. Plus arcade et plus rapide que son prédécesseur, idéal en 4 joueurs simultanés.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mbombrd-image.png</image>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Wrestling</genre>
+		<players>4</players>
+	</game>
+	<game>
+		<path>./cps1/nemo.zip</path>
+		<name>Nemo</name>
+		<desc>Inspiré du dessin animé Little Nemo: Adventures in Slumberland. Nemo explore le monde des rêves Slumberland avec son ami Flip pour trouver la Princesse. La mécanique unique : il donne des bonbons aux animaux (grenouille, gorille, taupe, lézard) pour les chevaucher, chacun avec ses pouvoirs. 7 stages oniriques.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/nemo-image.png</image>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/pang3.zip</path>
+		<name>Pang! 3</name>
+		<desc>Troisième opus du célèbre puzzle-action de Mitchell édité par Capcom. Éclate les bulles rebondissantes au harpon — quand une grosse bulle éclate, elle se divise. 3 difficultés (Beginner, Normal, Panic), 4 personnages jouables aux capacités différentes (double harpon, tir rapide), décors basés sur des œuvres d'art classiques.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/pang3-image.png</image>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Mitchell</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/pnickj.zip</path>
+		<name>Pnickies</name>
+		<desc>Puzzle-game Capcom inspiré de Puyo Puyo, uniquement sorti au Japon. Empile des blocs de gélatine colorés et déclenche des chain-reactions. Spécificité : les blocs ne disparaissent que si tu connectes un groupe contenant 2 blocs étoile, ce qui change toute la stratégie comparée à Puyo Puyo.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/pnickj-image.png</image>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/slammast.zip</path>
+		<name>Saturday Night Slam Masters</name>
+		<desc>Premier jeu de catch arcade de Capcom, character-designé par Tetsuo Hara (Ken le Survivant). 10 catcheurs charismatiques (Haggar de Final Fight inclus !), prises spectaculaires, combats hors du ring. Solo, versus, ou battle royal à 4 — du grand spectacle.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/slammast-image.png</image>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports</genre>
+		<players>4</players>
+	</game>
+	<game>
+		<path>./cps1/sf2ce.zip</path>
+		<name>Street Fighter II' : Champion Edition</name>
+		<desc>Champion Edition débloque les 4 boss (Balrog, Vega, Sagat, M. Bison) comme persos jouables, ajoute le miroir versus, équilibre les coups et augmente la vitesse. 12 combattants au total. La version qui a définitivement consacré SF II comme le roi des jeux de combat arcade.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sf2ce-image.png</image>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/sf2hf.zip</path>
+		<name>Street Fighter II' : Hyper Fighting</name>
+		<desc>Hyper Fighting (Turbo au Japon) accélère le rythme par rapport à Champion Edition. Nouveaux coups spéciaux pour la plupart des persos (Kikoken pour Chun-Li, téléportation pour Dhalsim), couleurs alternatives, vitesse sélectionnable. La version définitive du SF II original avant Super SF II.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sf2hf-image.png</image>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/sf2.zip</path>
+		<name>Street Fighter II : The World Warrior</name>
+		<desc>Le jeu qui a inventé le genre versus fighting moderne. 8 personnages jouables aux mouvements spéciaux uniques (Hadoken, Shoryuken, Sonic Boom, Yoga Flame, Spinning Pile Driver, Tiger Shot), 4 boss CPU (Balrog, Vega, Sagat, M. Bison). Les combos accidentellement découverts ont révolutionné le combat 2D. La borne qui a sauvé l'arcade.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sf2-image.png</image>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/strider.zip</path>
+		<name>Strider</name>
+		<desc>Platformer-action légendaire avec Strider Hiryu, ninja cyborg le plus puissant des Striders, qui doit vaincre Grandmaster Meio dans un futur dystopique en 2048. Acrobaties spectaculaires, sabre laser Cypher qui découpe tout, alliés robotiques (panthère, hawk, droïd). Esthétique unique entre cyberpunk et fantasy soviétique.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/strider-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/kod.zip</path>
+		<name>The King of Dragons</name>
+		<desc>Beat'em up heroic-fantasy Capcom jouable à 3. Cinq classes au choix (Guerrier, Magicien, Elfe, Nain, Clerc) avec leurs propres armes/magies. Traverse 16 stages remplis d'orcs, gnolls, harpies, wyvernes, cyclopes, minotaures pour vaincre le dragon rouge Gildiss. XP qui fait monter en niveau les attributs du personnage.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/kod-image.png</image>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>3</players>
+	</game>
+	<game>
+		<path>./cps1/punisher.zip</path>
+		<name>The Punisher</name>
+		<desc>Adaptation Marvel par Capcom. Beat'em up jouable à 2 où Frank Castle et Nick Fury traquent Wilson Fisk (Kingpin). Combat à mains nues mais surtout armes à feu omniprésentes (pistolets, fusils à pompe, lance-flammes). Mise en scène brutale fidèle au comics, un des meilleurs beat'em up Capcom.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/punisher-image.png</image>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/3wonders.zip</path>
+		<name>Three Wonders</name>
+		<desc>Compilation Capcom de trois mini-jeux : Midnight Wanderers (platformer-shoot avec le hobbit Lou et Siva), Chariot (shoot façon Gradius avec les mêmes héros), et Don't Pull! (puzzle façon Eggerland où Don le lapin ou Pull l'écureuil poussent des blocs pour écraser les monstres). Jusqu'à deux joueurs.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/3wonders-image.png</image>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/unsquad.zip</path>
+		<name>U.N. Squadron</name>
+		<desc>Shoot'em up à scrolling horizontal Capcom basé sur le manga Area 88. Choisis un des 3 pilotes mercenaires (Shin, Mickey, Greg) et achète tes appareils et armes en boutique entre les missions contre le groupe terroriste Project 4. Économie tactique, jet fighters réalistes.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/unsquad-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/varth.zip</path>
+		<name>Varth: Operation Thunderstorm</name>
+		<desc>Shoot'em up vertical Capcom dans la lignée de 1942, mais beaucoup plus difficile. 30 stages, ton chasseur équipé de drones (options) qui te suivent et peuvent être positionnés en plusieurs configurations défensives. Bullet hell avant l'heure, souvent ignoré mais considéré comme un des meilleurs shmups Capcom.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/varth-image.png</image>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps1/wof.zip</path>
+		<name>Warriors of Fate</name>
+		<desc>Beat'em up Capcom basé sur le Roman des Trois Royaumes chinois, suite spirituelle de Dynasty Wars. Cinq guerriers légendaires (Guan Yu, Zhao Yun, Zhang Fei, Huang Zhong, Wei Yan) défendent l'empire à coups d'armes en mêlée, parfois à cheval. Énormes boss, ambiance épique chinoise, jouable à 3.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/wof-image.png</image>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>3</players>
+	</game>
+	<game>
+		<path>./cps1/willow.zip</path>
+		<name>Willow</name>
+		<desc>Adaptation du film Willow de Ron Howard. Platformer shoot'em up où tu incarnes Willow Ufgood ou Madmartigan pour sauver le bébé Elora Danan de la Reine Bavmorda. 6 niveaux suivant les scènes du film, pièces d'or et coffres à ramasser pour acheter armes et power-ups dans une boutique. Plutôt réussi pour un tie-in.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/willow-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Lucasfilm Games</publisher>
+		<genre>Platform</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/1944.zip</path>
+		<name>1944 : The Loop Master</name>
+		<desc>1944: The Loop Master, suite spirituelle de la série 19XX. Shoot'em up vertical Capcom où tu pilotes un P-38 Lightning ou un Mosquito à travers la Seconde Guerre mondiale. Système de loopings (rolls) pour esquiver et déclencher des supers, bombes dévastatrices, énormes boss aériens et navals. Co-développé avec Eighting/Raizing.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/1944-image.png</image>
+		<releasedate>20000620T000000</releasedate>
+		<developer>Eighting</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/19xx.zip</path>
+		<name>19XX : The War Against Destiny</name>
+		<desc>19XX: The War Against Destiny, shoot'em up vertical Capcom mêlant éléments WW2 et futuristes. 3 appareils au choix (Lightning, Mosquito, Shinden), system de tirs chargeables et lock-on. Boss spectaculaires, level design varié (jungle, base sous-marine, dirigeable géant). Un des shmups arcade les plus appréciés des années 90.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/19xx-image.png</image>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/avsp.zip</path>
+		<name>Alien vs. Predator</name>
+		<desc>Alien vs. Predator, beat'em up Capcom basé sur les deux licences cultes. 4 joueurs au choix : Major Schaefer, Lieutenant Linn, et deux Predators (Hunter et Warrior). Combine combat à mains nues, armes ramassées (pulse rifle, smartgun, plasmacaster) et coups spéciaux. Ambiance ciné fidèle, considéré comme l'un des meilleurs beat'em up.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/avsp-image.png</image>
+		<releasedate>19940520T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>3</players>
+	</game>
+	<game>
+		<path>./cps2/armwar.zip</path>
+		<name>Armored Warriors</name>
+		<desc>Armored Warriors, beat'em up Capcom où tu pilotes un mecha. Jusqu'à 3 joueurs avec des mechs personnalisables (jambes à roues/chenilles/pattes, bras avec mitrailleuses, lasers, missiles...). Les armes ramassables remplacent celles de ton mech à la volée. Suite spirituelle de Cyberbots. Univers de SF militaire.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/armwar-image.png</image>
+		<releasedate>19940916T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>3</players>
+	</game>
+	<game>
+		<path>./cps2/batcir.zip</path>
+		<name>Battle Circuit</name>
+		<desc>Battle Circuit, dernier beat'em up arcade de Capcom. 5 chasseurs de prime aux styles ultra variés (Cyber Blue, Captain Silver, Yellow Iris, Pink Ostrich, Alien Green) traquent le Dr. Saturn dans un futur SF coloré. Système d'XP pour acheter des coups spéciaux, tag-team, action très rapide. Pépite méconnue.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/batcir-image.png</image>
+		<releasedate>19970319T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>4</players>
+	</game>
+	<game>
+		<path>./cps2/csclub.zip</path>
+		<name>Capcom Sports Club</name>
+		<desc>Capcom Sports Club, compilation de 3 sports cartoon (basket, foot, tennis) avec graphismes mignons et action arcade très accessible. Jusqu'à 2 joueurs en simultané. Plus léger et fun que sérieux, parfait pour des parties courtes.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/csclub-image.png</image>
+		<releasedate>19970822T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Multisports</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/cybots.zip</path>
+		<name>Cyberbots : Fullmetal Madness</name>
+		<desc>Cyberbots: Fullmetal Madness, jeu de combat Capcom avec mechas géants (Variant Armors). 15 mechas customisables au choix avec armes différentes (mitrailleuses, lasers, missiles, sabres). Hauts gauges de tension, mouvements aériens (boost). Spin-off des Armored Warriors.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/cybots-image.png</image>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/dstlk.zip</path>
+		<name>Darkstalkers: The Night Warriors</name>
+		<desc>Darkstalkers: The Night Warriors (Vampire), premier jeu de la série culte de combat Capcom. 10 monstres jouables (Morrigan vampire succube, Demitri vampire classique, Jon Talbain loup-garou, Felicia chat-humanoïde, Sasquatch, etc.). Graphismes sprites magnifiques, gameplay nerveux et fou. A inspiré Marvel vs Capcom.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/dstlk-image.png</image>
+		<releasedate>19940712T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/dimahoo.zip</path>
+		<name>Dimahoo</name>
+		<desc>Dimahoo (Great Mahou Daisakusen), shoot'em up vertical Capcom/Raizing dans un univers heroic-fantasy. 4 héros volants aux capacités très différentes (épée, magie, etc.) collectent gold pendant la partie. Bullet hell stylisé, médailles qui multiplient le score, ambiance unique.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/dimahoo-image.png</image>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Raizing</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/ddsom.zip</path>
+		<name>Dungeons &amp; Dragons: Shadow over Mystara</name>
+		<desc>Dungeons &amp; Dragons: Shadow over Mystara, suite directe de Tower of Doom. Beat'em up RPG Capcom jouable à 4 — Guerrier, Mage, Elfe, Nain, Clerc, Voleuse. Magies utilisables avec slots, parchemins, anneaux, plus de 40 sorts. Système de combat plus profond que le 1, considéré comme le meilleur beat'em up Capcom et un des meilleurs jamais faits.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ddsom-image.png</image>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>4</players>
+	</game>
+	<game>
+		<path>./cps2/ddtod.zip</path>
+		<name>Dungeons &amp; Dragons: Tower of Doom</name>
+		<desc>Dungeons &amp; Dragons: Tower of Doom, beat'em up RPG Capcom jouable à 4 dans l'univers D&amp;D. Choisis Guerrier, Elfe, Nain ou Clerc, lance des sorts par slots, équipement gérable, choix de dialogues qui influencent l'histoire. Premier mélange réussi beat'em up + RPG dans l'arcade. Suivi par Shadow over Mystara.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ddtod-image.png</image>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Beat'em Up</genre>
+		<players>4</players>
+	</game>
+	<game>
+		<path>./cps2/ecofghtr.zip</path>
+		<name>Eco Fighters</name>
+		<desc>Eco Fighters (Ultimate Ecology), shoot'em up horizontal Capcom avec mécanique unique : ton vaisseau a une option rotative à 360° contrôlée par un second stick. Thème écologique (lutte contre les pollueurs). Visuellement très coloré et stylisé.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ecofghtr-image.png</image>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/gigawing.zip</path>
+		<name>Giga Wing</name>
+		<desc>Giga Wing, bullet hell Capcom/Takumi mémorable pour son score à 13 chiffres et son reflect barrier qui renvoie les balles ennemies en multiplicateurs de score. 4 vaisseaux, missions courtes mais intenses. Considéré comme l'un des shmups les plus accessibles tout en récompensant la maîtrise.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/gigawing-image.png</image>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Takumi</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/hsf2.zip</path>
+		<name>Hyper Street Fighter II: The Anniversary Edition</name>
+		<desc>Hyper Street Fighter II: The Anniversary Edition, célébration des 10 ans de SF II. Sélectionne ton personnage parmi 16 combattants ET la version de SF II à utiliser (World Warrior, Champion Edition, Hyper Fighting, Super, Super Turbo) — Ken Hyper Fighting peut affronter Akuma Super Turbo. Hommage ultime à la série.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/hsf2-image.png</image>
+		<releasedate>20031201T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/mmatrix.zip</path>
+		<name>Mars Matrix: Hyper Solid Shooting</name>
+		<desc>Mars Matrix: Hyper Solid Shooting, bullet hell Capcom/Takumi successeur de Giga Wing. Reflect Force qui absorbe les balles ennemies et les renvoie en jets dévastateurs. Système de scoring à 16 chiffres, cubes à ramasser, niveau de difficulté absolument tordu. Pour les hardcore.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mmatrix-image.png</image>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Takumi</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/msh.zip</path>
+		<name>Marvel Super Heroes</name>
+		<desc>Marvel Super Heroes, jeu de combat Capcom avec 10 super-héros Marvel jouables (Spider-Man, Hulk, Iron Man, Captain America, Wolverine, Psylocke, Magneto, Juggernaut, Shuma-Gorath, Blackheart) + Thanos en boss. Système des Infinity Gems qui boostent les stats. Sprites superbes, gameplay rapide et fluide.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/msh-image.png</image>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/mshvsf.zip</path>
+		<name>Marvel Super Heroes vs. Street Fighter</name>
+		<desc>Marvel Super Heroes Vs. Street Fighter, suite directe de X-Men vs SF. Mélange combattants Marvel et SF en équipes de 2 avec tags dynamiques. Système des special partner pour assist attacks. 17 personnages base + secrets. Précurseur direct de MvC.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mshvsf-image.png</image>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/mvsc.zip</path>
+		<name>Marvel vs. Capcom : Clash of Super Heroes</name>
+		<desc>Marvel Vs. Capcom: Clash of Super Heroes, le crossover de tous les fans. 15 combattants Marvel + 15 Capcom dont des nouveaux venus (Captain Commando, Strider Hiryu, Mega Man, Jin de Cyberbots). Équipes de 2 + assist character. Système de jeu rapide et flashy, hyper combos cinématiques. Pierre angulaire de la série MvC.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mvsc-image.png</image>
+		<releasedate>19980123T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/megaman2.zip</path>
+		<name>Mega Man 2: The Power Fighters</name>
+		<desc>Mega Man 2: The Power Fighters, suite du Power Battle. Boss-rush amélioré avec nouveaux Robot Masters de MM7 et MM8 ajoutés. Choisis Mega Man, Proto Man, Bass ou Duo, sélectionne une mission (Recover the Parts / Search for Wily / Save Roll). Versus deux joueurs très intense.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/megaman2-image.png</image>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Vs Co-op</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/mpang.zip</path>
+		<name>Mighty! Pang</name>
+		<desc>Mighty! Pang, suite arcade de la série Pang/Buster Bros par Mitchell/Capcom. Éclate les bulles rebondissantes au harpon avant qu'elles te touchent. Graphismes améliorés, nouveaux power-ups (harpons multiples, bouclier), 100+ stages à travers le monde. Tu peux jouer à deux en coopératif.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mpang-image.png</image>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Mitchell</developer>
+		<publisher>Mitchell</publisher>
+		<genre>Puzzle</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/nwarr.zip</path>
+		<name>Night Warriors: Darkstalkers' Revenge</name>
+		<desc>Night Warriors: Darkstalkers' Revenge (Vampire Hunter), suite de Darkstalkers/Vampire. Tous les persos du 1 + 4 nouveaux (Donovan, Hsien-Ko, Lei-Lei, Pyron). Gameplay équilibré, EX Specials, animations magnifiques. Beaucoup considèrent que c'est le meilleur de la série avant Vampire Savior.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/nwarr-image.png</image>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/progear.zip</path>
+		<name>Progear</name>
+		<desc>Progear, shoot'em up horizontal Capcom/Cave avec style steampunk magnifique. Dernier jeu CPS2 sorti. Système de scoring complexe basé sur les médailles et les boss. 4 pilotes au choix dans des biplans/triplans. Esthétique magnifique, bullet hell raisonnable, bande-son superbe. Une perle.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/progear-image.png</image>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/pzloop2.zip</path>
+		<name>Puzz Loop 2</name>
+		<desc>Puzz Loop 2 (Magnetica), puzzle-game Capcom basé sur Puzz Loop. Tire des billes colorées dans un train de billes qui s'enroule pour faire des matches de 3+. Quand 3 billes s'alignent, elles disparaissent. Doit empêcher le train d'atteindre le centre. Addictif comme jamais.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/pzloop2-image.png</image>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Mitchell</developer>
+		<publisher>Mitchell</publisher>
+		<genre>Puzzle</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/ringdest.zip</path>
+		<name>Ring of Destruction: Slam Masters II</name>
+		<desc>Ring of Destruction: Slammasters II (Slam Masters 2 au Japon), deuxième volet du catch Capcom. Passage du gameplay 2D classique de Slam Masters à un système de combat plus arcade-fighter. 10 catcheurs (Haggar inclus). Combats spectaculaires.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ringdest-image.png</image>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/sfa2.zip</path>
+		<name>Street Fighter Alpha 2</name>
+		<desc>Street Fighter Alpha 2, suite très améliorée du premier Alpha. 18 persos dont nouveaux venus (Rolento, Sakura, Dhalsim, Zangief, etc.). Système Custom Combo affiné, Alpha Counter facilité, vitesse augmentée. Considéré par beaucoup comme le meilleur SF Alpha.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sfa2-image.png</image>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/sfa3.zip</path>
+		<name>Street Fighter Alpha 3</name>
+		<desc>Street Fighter Alpha 3, le plus complet de la trilogie Alpha avec 31 combattants (le plus gros roster SF à l'époque). 3 systèmes au choix (A-ism Alpha classique, V-ism Custom Combos, X-ism Super Turbo old-school). Modes World Tour, Arcade, Versus, Training. Le summum de la série Alpha.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sfa3-image.png</image>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/sfa.zip</path>
+		<name>Street Fighter Alpha : Warriors' Dreams</name>
+		<desc>Street Fighter Alpha: Warriors' Dreams, premier de la série Alpha (Zero au Japon) servant de préquelle à SF II. Style anime, 13 persos dont les jeunes versions de Ryu, Ken et Chun-Li + Sodom et Birdie de Final Fight. Système Alpha Counter (parade), Custom Combos, Super Combos à 3 niveaux.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sfa-image.png</image>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/sfz2al.zip</path>
+		<name>Street Fighter Zero 2 Alpha</name>
+		<desc>Street Fighter Zero 2 Alpha (Asia), version intermédiaire entre Zero 2 et Zero 3 avec des ajouts uniques : modes Dramatic Battle, Survival, Mode Z, et le personnage Cammy. Édition asiatique souvent oubliée mais très intéressante pour les fans.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/sgemf.zip</path>
+		<name>Super Gem Fighter: Mini Mix</name>
+		<desc>Super Gem Fighter Mini Mix (Pocket Fighter), jeu de combat Capcom super-déformé avec 11 persos chibi de SF, Darkstalkers et Final Fight. Système Mighty Combo unique avec changements de costumes hilarants, gemmes à ramasser pour booster les coups. Fun et accessible.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sgemf-image.png</image>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/spf2t.zip</path>
+		<name>Super Puzzle Fighter II Turbo</name>
+		<desc>Super Puzzle Fighter II Turbo, puzzle-game compétitif Capcom avec persos chibi de SF et Darkstalkers. Empile des Crash Gems pour exploser des groupes de Power Gems. Plus tu fais de gros groupes, plus tu envoies de gros packs de gênes à l'adversaire. Culte pour son équilibre entre stratégie et nervosité.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/spf2t-image.png</image>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/ssf2t.zip</path>
+		<name>Super Street Fighter II Turbo</name>
+		<desc>Super Street Fighter II Turbo, le standard absolu du SF II pour les compétitions. Akuma jouable en code secret, Super Combos, air combos, gameplay accéléré par rapport à Super. Considéré pendant longtemps comme le SF II définitif et toujours joué en tournoi aujourd'hui.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ssf2t-image.png</image>
+		<releasedate>19940223T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/ssf2.zip</path>
+		<name>Super Street Fighter II: The New Challengers</name>
+		<desc>Super Street Fighter II: The New Challengers, ajoute 4 nouveaux combattants (Cammy, T. Hawk, Dee Jay, Fei Long) au roster pour 16 total. Sprites redessinés, nouveaux background, nouveau système de scoring. Premier vrai upgrade majeur depuis Hyper Fighting.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ssf2-image.png</image>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/vhunt2.zip</path>
+		<name>Vampire Hunter 2: Darkstalkers' Revenge</name>
+		<desc>Vampire Hunter 2: Darkstalkers Revenge, dump japonais qui mélange les balances de Vampire Savior avec les persos exclus du 3 (Donovan, Pyron, Huitzil). Pour collectionneurs et fans hardcore de la série Darkstalkers/Vampire.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/vhunt2-image.png</image>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/vsav2.zip</path>
+		<name>Vampire Savior 2 : The Lord of Vampire</name>
+		<desc>Vampire Savior 2: The Lord of Vampire (Japan), refonte de Vampire Savior avec retour des persos coupés (Donovan, Pyron, Huitzil) et balances ajustées. Sortie uniquement au Japon. Variante recherchée par les fans de la série Vampire.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/vsav2-image.png</image>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/vsav.zip</path>
+		<name>Vampire Savior : World of Darkness</name>
+		<desc>Vampire Savior: The Lord of Vampire (Darkstalkers 3 en occident), apogée de la série Darkstalkers de Capcom. Système de combat révolutionnaire : Dark Force activation, Mighty Combos, Pursuits. 15 persos jouables dont nouveaux venus (B.B. Hood, Q-Bee, Jedah, Lilith). Considéré comme un sommet du jeu de combat Capcom.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/vsav-image.png</image>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/xmvsf.zip</path>
+		<name>X-Men vs. Street Fighter</name>
+		<desc>X-Men Vs. Street Fighter, mash-up entre Capcom et Marvel avec équipes de 2 personnages et tag-team dynamique. 17 combattants au choix. Premier vrai versus crossover et fondement de toute la série qui suit (MSHvSF, MvC, MvC2).</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/xmvsf-image.png</image>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps2/xmcota.zip</path>
+		<name>X-Men : Children of the Atom</name>
+		<desc>X-Men: Children of the Atom, premier jeu de combat Capcom avec les X-Men. 10 mutants jouables (Wolverine, Cyclops, Storm, Psylocke, Iceman, Colossus, Spiral, Silver Samurai, Sentinel, Omega Red) + Magneto et Juggernaut en boss. Précurseur direct de la série Marvel vs Capcom.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/xmcota-image.png</image>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps3/jojoba.zip</path>
+		<name>Jojo's Bizarre Adventure</name>
+		<desc>JoJo's Bizarre Adventure (Heritage for the Future), upgrade arcade-finale du jeu Capcom JoJo. Roster étendu à 22 persos avec ajouts (Pet Shop, Mariah, Petshop, etc.), nouveaux coups, équilibrage. La version définitive et toujours jouée en compétition pour son gameplay unique.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/jojoba-image.png</image>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps3/jojo.zip</path>
+		<name>JoJo's Venture</name>
+		<desc>JoJo's Venture (JoJo's Bizarre Adventure: Heritage for the Future), jeu de combat Capcom basé sur la partie 3 du manga Stardust Crusaders. Système unique des Stands (esprits-combattants qu'on active séparément du perso). 17 persos jouables, animations magnifiques fidèles au manga d'Hirohiko Araki.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/jojo-image.png</image>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps3/redearth.zip</path>
+		<name>Red Earth</name>
+		<desc>Red Earth (Warzard au Japon), premier jeu CPS3 et seul beat-fighter heroic-fantasy de Capcom. 4 héros jouables (Leo le guerrier, Tessa la mage, Mai-Ling la martialiste, Kenji le ninja) qui combattent des boss monstrueux. Système d'XP qui débloque coups spéciaux, password de sauvegarde. Visuellement spectaculaire.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/redearth-image.png</image>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps3/sfiii2.zip</path>
+		<name>Street Fighter III : 2nd Impact - Giant Attack</name>
+		<desc>Street Fighter III 2nd Impact: Giant Attack, premier upgrade de SF III. Ajoute Hugo (alias Andore de Final Fight), Akuma, et le boss Urien comme jouables. Système EX Special, mécanique de Parry affinée. Toujours superbe visuellement.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sfiii2-image.png</image>
+		<releasedate>19970930T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps3/sfiii3.zip</path>
+		<name>Street Fighter III : 3rd Strike - Fight for the Future</name>
+		<desc>Street Fighter III 3rd Strike: Fight for the Future, l'aboutissement de SF III et considéré par beaucoup comme le sommet du jeu de combat 2D. 19 persos avec ajouts marquants (Chun-Li, Makoto, Q, Twelve, Remy). Système de Parry parfaitement maîtrisé. Toujours joué en tournoi vingt ans après, le 'Daigo Parry' EVO 2004 est légendaire.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sfiii3-image.png</image>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./cps3/sfiii.zip</path>
+		<name>Street Fighter III : New Generation</name>
+		<desc>Street Fighter III: New Generation, le reboot complet de Street Fighter en 1997. Roster entièrement renouvelé (seuls Ryu et Ken reviennent), animations magnifiques jamais égalées depuis. Système de Parry révolutionnaire qui demande un timing parfait pour annuler une attaque. Réservé aux puristes à sa sortie.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/sfiii-image.png</image>
+		<releasedate>19970201T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./mame/toki.zip</path>
+		<name>Toki</name>
+		<desc>Toki (Juju Densetsu au Japon), platformer-action arcade culte de TAD Corporation (1989). Toki, transformé en singe par un sorcier maléfique, doit sauver sa bien-aimée Miho. Crache des boules d'énergie depuis sa bouche pour zigouiller les ennemis, ramasse des power-ups (tir 3-way, casque, etc.). Graphismes superbes, ambiance jungle/tribale unique.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/toki-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Tad</developer>
+		<publisher>Tad</publisher>
+		<genre>Platform</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/ddpsdoj.zip</path>
+		<name>Dodonpachi Saidaioujou</name>
+		<desc>DoDonPachi SaiDaiOuJou, le 5e opus principal de la série DonPachi de Cave (2012). Patterns parmi les plus tordus jamais conçus par Cave. 3 vaisseaux jouables avec leurs Strong Styles propres, système de Hyper qui charge en absorbant les balles. TLB Hibachi de retour, plus brutal que jamais. Référence absolue du bullet hell.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ddpsdoj-image.png</image>
+		<releasedate>20120420T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Cave</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/ddpdfk.zip</path>
+		<name>DoDonPachi Resurrection</name>
+		<desc>DoDonPachi Dai-Fukkatsu, retour aux sources de la série Cave (2008). Système Type A/B/C avec différents trade-offs entre tir et laser. Patterns rapides et tordus. Strong Style ou Power Style. Sublime visuellement.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ddpdfk-image.png</image>
+		<releasedate>20080101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/donpachi.zip</path>
+		<name>DonPachi</name>
+		<desc>DonPachi, premier opus de la série Cave qui a inventé le bullet hell moderne (1995). Système de combo chain (enchaîner les ennemis sans interruption multiplie le score). Trois vaisseaux. Boss finaux mémorables. La pierre fondatrice de tout le genre.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/donpachi-image.png</image>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Atlus</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/esprade.zip</path>
+		<name>ESP Ra.De.</name>
+		<desc>ESP Ra.De, bullet hell Cave de 1998 avec persos psychiques flottants au lieu de vaisseaux. 3 persos aux pouvoirs très différents (Yusuke, Irori, Alice). Patterns variés et inventifs. Considéré comme un sommet artistique de Cave.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/esprade-image.png</image>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Atlus</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/espgal.zip</path>
+		<name>Espgaluda</name>
+		<desc>Espgaluda, suite spirituelle de ESP Ra.De de Cave (2003). Système Awakening : transforme ton perso en mode super-puissant qui ralentit les balles ennemies (à utiliser stratégiquement). 3 persos psychiques. Très bel univers fantasy.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/espgal-image.png</image>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/espgal2.zip</path>
+		<name>Espgaluda II</name>
+		<desc>Espgaluda II, suite directe d'Espgaluda de Cave (2005). Système Awakening / Tateha plus profond, génération de gemmes (Kakera) pour booster le score. 3 persos jouables. Patterns sublimes, bande-son magnifique. Sommet du Cave moderne.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/espgal2-image.png</image>
+		<releasedate>20050101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/feversos.zip</path>
+		<name>Fever SOS</name>
+		<desc>Fever SOS (Dangun Feveron au Japon), shmup vertical Cave de 1998 sur thème disco/funk. Bande-son funky décalée pour le genre. Système de score basé sur la collecte d'humains-disco sauvés des ennemis détruits. Décalé et fun.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/feversos-image.png</image>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Nihon Systems</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/fireshrk.zip</path>
+		<name>Fire Shark</name>
+		<desc>Fire Shark (Same! Same! Same! au Japon), shmup vertical Toaplan de 1989. Tu pilotes un biplan militaire dans la lignée de Flying Shark/Sky Shark. Patterns difficiles, level design varié, bande-son entraînante. Suite directe de Flying Shark.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/fireshrk-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/fixeight.zip</path>
+		<name>FixEight</name>
+		<desc>Fix Eight (Truxton II), shmup vertical Toaplan de 1992 jouable à 3. 8 persos au choix avec armes différentes, mécanique unique de Choice Box pour sélectionner power-ups. Boss imposants. Une des dernières grandes œuvres Toaplan.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/fixeight-image.png</image>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shooter</genre>
+		<players>3</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/fshark.zip</path>
+		<name>Sky Shark</name>
+		<desc>Flying Shark (Sky Shark aux USA), grand classique Toaplan de 1987. Biplan militaire dans un shmup vertical WW1/WW2-inspiré. Patterns lents mais précis qui demandent de la stratégie. Boss spectaculaires. Premier hit majeur de Toaplan.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/fshark-image.png</image>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Taito</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/grindstm.zip</path>
+		<name>Grind Stormer</name>
+		<desc>Grind Stormer (V-Five au Japon), shmup vertical Toaplan de 1992. Power-ups Gradius-like via Choice Box. Boss massifs, level design varié. Tradition Toaplan classique sur le déclin de l'arcade.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/grindstm-image.png</image>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/guwange.zip</path>
+		<name>Guwange</name>
+		<desc>Guwange, shmup vertical Cave de 1999 dans un Japon féodal mystique. 3 persos au choix (samouraï, prêtresse, fillette) qui projettent un shikigami (familier) pour absorber balles ennemies. Atmosphère unique, bande-son envoûtante. Très différent des autres Cave.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/guwange-image.png</image>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Atlus</publisher>
+		<genre>Shoot'em Up</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/hellfire.zip</path>
+		<name>Hellfire</name>
+		<desc>Hellfire, shmup horizontal Toaplan de 1989. Système de tir directionnel (4 directions sélectionnables avec le bouton fire). Boss énormes, patterns mémorables. Un des premiers grands shmups horizontaux de Toaplan.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/hellfire-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/ibara.zip</path>
+		<name>Ibara</name>
+		<desc>Ibara, shmup vertical Cave de 2005 inspiré de Battle Garegga (les anciens d'Eighting/Raizing chez Cave). Style militaire dur, scoring complexe par médailles, rank system difficile à gérer. Pour vétérans du genre.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ibara-image.png</image>
+		<releasedate>20050101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/ibarablk.zip</path>
+		<name>Ibara Kuro Black Label</name>
+		<desc>Ibara Kuro Black Label, version Black Label rééquilibrée d'Ibara. Système scoring affiné, patterns ajustés. Toujours aussi old-school militaire que le original. Sortie limitée, très recherchée.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ibarablk-image.png</image>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Cave</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/ket.zip</path>
+		<name>Ketsui - Kizuna Jigoku Tachi</name>
+		<desc>Ketsui: Kizuna Jigoku Tachi, shmup vertical Cave de 2003 considéré comme un sommet absolu du genre. Système de scoring complexe basé sur les chips (médailles) et le close-range pour amplifier les chains. TLB Evaccaneer Doom redoutable. Toujours joué en compétition.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ket-image.png</image>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/mmpork.zip</path>
+		<name>Muchi Muchi Pork!</name>
+		<desc>Muchi Muchi Pork!, shmup vertical Cave de 2007 avec persos cartoon cochons-girls. Univers extravagant, système Lard ! qui se charge en absorbant balles ennemies (style Donpachi mais avec esprit Cave moderne). Fun et accessible pour un Cave.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mmpork-image.png</image>
+		<releasedate>20070101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/mushisam.zip</path>
+		<name>Mushihime-Sama</name>
+		<desc>Mushihime-sama, bullet hell vertical Cave de 2004 considéré comme l'un de leurs chefs-d'œuvre. Princesse Reco sur sa licorne arc-en-ciel face à des hordes d'insectes géants. 3 modes (Original facile-ish, Maniac difficile, Ultra impossible). Visuellement et musicalement sublime.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/mushisam-image.png</image>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/futaribl.zip</path>
+		<name>Mushihime-Sama Futari Black Label</name>
+		<desc>Mushihime-sama Futari Black Label, version Black Label arcade avec son mode God Mode mythique (le bullet hell le plus tordu jamais créé par Cave). Réservé aux dieux du shmup. TLB Larsa redoutable.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/futaribl-image.png</image>
+		<releasedate>20070101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/futari15.zip</path>
+		<name>Mushihime-Sama Futari</name>
+		<desc>Mushihime-sama Futari Ver 1.5, suite de Mushihime-sama (Cave 2006). Ver 1.5 est l'update arcade qui ajoute le mode Black Label et équilibre les modes Original/Maniac/Ultra. Patterns parmi les plus tordus de Cave. Reine Reco au sommet de sa forme.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/futari15-image.png</image>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/tigerh.zip</path>
+		<name>Tiger Heli</name>
+		<desc>Tiger-Heli, premier shmup Toaplan de 1985. Tu pilotes un hélicoptère Tiger à travers la jungle vietnamienne en abattant tanks et bases. Bombes spéciales dévastatrices à ramasser. La pierre fondatrice du genre vertical à la Toaplan.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/tigerh-image.png</image>
+		<releasedate>19850101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Taito</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/truxton.zip</path>
+		<name>Truxton</name>
+		<desc>Truxton (Tatsujin au Japon), shmup vertical Toaplan de 1988. Trois types d'armes (vulcan rouge, laser bleu, power vert) à upgrader. Patterns demandant mémorisation et précision. Bande-son culte. Un des piliers Toaplan.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/truxton-image.png</image>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/truxton2.zip</path>
+		<name>Truxton II</name>
+		<desc>Truxton II (Tatsujin Oh), suite de Truxton Toaplan de 1992. Système d'armes amélioré, patterns plus rapides. Considéré comme la perfection du système Truxton, mais difficulté impitoyable. Bande-son toujours culte.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/truxton2-image.png</image>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/twincobr.zip</path>
+		<name>Twin Cobra</name>
+		<desc>Twin Cobra (Kyukyoku Tiger), shmup vertical Toaplan de 1987 suite de Tiger-Heli. Hélicoptères de combat avec armes Vulcan, Wave (laser), Bomb. Excellent level design. Adopté par les premiers compétiteurs du genre.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/twincobr-image.png</image>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/twinhawk.zip</path>
+		<name>Twin Hawk</name>
+		<desc>Twin Hawk (Daisenpu au Japon), shmup vertical militaire Toaplan de 1989. Biplans en formation, escouade de chasseurs renforts à appeler en bombe. Action old-school typique Toaplan, plaisant et accessible.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/twinhawk-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Taito</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/vimana.zip</path>
+		<name>Vimana</name>
+		<desc>Vimana, shmup vertical Toaplan de 1991 inspiré par la mythologie indienne (les Vimanas sont des vaisseaux des dieux hindous). 3 vaisseaux, patterns rapides et stylisés. Visuellement et musicalement très exotique pour l'époque.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/vimana-image.png</image>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/zerowing.zip</path>
+		<name>Zero Wing</name>
+		<desc>Zero Wing, shmup horizontal Toaplan de 1989 célèbre pour son intro 'All your base are belong to us' devenue mème internet absolu. Au-delà du mème, c'est un excellent shmup horizontal classique Toaplan. Trois armes (Vulcan, Laser, Homing).</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/zerowing-image.png</image>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Taito</publisher>
+		<genre>Shooter / Horizontal</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/akatana.zip</path>
+		<name>Akai Katana</name>
+		<desc>Akai Katana, dernier shmup Cave horizontal sorti en arcade (2010). Univers dieselpunk samouraï dans un Japon parallèle. 3 modes (Origin, Slash, Climax) avec mécaniques différentes mais centrées sur la gestion d'épées géantes pour absorber les balles ennemies. Bullet hell stylisé.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/akatana-image.png</image>
+		<releasedate>20100820T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Cave</publisher>
+		<genre>Shooter</genre>
+		<players>2</players>
+		<playcount>3</playcount>
+		<lastplayed>20260523T153255</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/alcon.zip</path>
+		<name>Alcon</name>
+		<desc>Alcon (Slap Fight aux USA), shmup vertical Toaplan classique de 1986. Système de power-ups façon Gradius avec sélection d'amélioration. Stages variés, boss à motifs précis. L'un des premiers chefs-d'œuvre Toaplan qui annonce DonPachi et autres.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/alcon-image.png</image>
+		<releasedate>19860101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20260523T153413</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/batsugun.zip</path>
+		<name>Batsugun</name>
+		<desc>Batsugun, shmup Toaplan de 1993 considéré comme le proto-bullet-hell, prédécesseur direct des Cave (la team Cave est issue de Toaplan). Vague de balles dense, 6 vaisseaux au choix avec power-up final dévastateur (super-arme). Bande-son et patterns mémorables.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/batsugun-image.png</image>
+		<releasedate>19930101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+		<playcount>2</playcount>
+		<lastplayed>20260523T155845</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/deathsml.zip</path>
+		<name>Deathsmiles</name>
+		<desc>Deathsmiles, bullet hell horizontal Cave dans un univers gothique mignon (sorcières adolescentes vs démons). 5 sorcières jouables avec familiers. Système Power Up / niveau de difficulté ajustable en cours de partie. Bullet hell accessible, perfect pour débuter dans le genre Cave.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/deathsml-image.png</image>
+		<releasedate>20070101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>2</players>
+		<playcount>2</playcount>
+		<lastplayed>20260523T155904</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/dsmbl.zip</path>
+		<name>Deathsmiles MegaBlack Label</name>
+		<desc>Deathsmiles MegaBlack Label, upgrade arcade de Deathsmiles avec nouveaux stages, persos (Sakura) et patterns ajustés. Plus difficile et complet que le premier. Toujours dans l'univers gothique chibi qui fait le charme de la série.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/dsmbl-image.png</image>
+		<releasedate>20080101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20260523T154650</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/ddonpach.zip</path>
+		<name>DoDonPachi</name>
+		<desc>DoDonPachi, le shmup qui a fondé le genre 'bullet hell' moderne. Suite de DonPachi, Cave 1997. Vague de balles roses absolument tordue, système de combo chain pour pousser le score, hidden TLB (True Last Boss) Hibachi devenu mème. Pièce maîtresse de l'arcade japonaise.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ddonpach-image.png</image>
+		<rating>1</rating>
+		<releasedate>19970205T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>Atlus</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+		<favorite>true</favorite>
+		<playcount>1</playcount>
+		<lastplayed>20260523T154929</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/dfkbl.zip</path>
+		<name>DoDonPachi Dai-Fukkatsu Black Label</name>
+		<desc>DoDonPachi Dai-Fukkatsu Black Label, version équilibrée et patchée de Dai-Fukkatsu. Mode Strong Style classique ou Bomb Style alternatif. Hibachi évidemment de retour en TLB. Pour fans hardcore qui veulent l'expérience définitive.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/dfkbl-image.png</image>
+		<releasedate>20100101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20260523T155258</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/ddp3.zip</path>
+		<name>DoDonPachi III</name>
+		<desc>DoDonPachi DaiOuJou (DoDonPachi III), troisième opus Cave 2002. Système Hyper qui multiplie tirs et score quand activé, gestion fine des bombes. TLB Hibachi de retour, encore plus brutal. Considéré par certains comme le meilleur DonPachi de tous.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/ddp3-image.png</image>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20260523T155357</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/dogyuun.zip</path>
+		<name>Dogyuun</name>
+		<desc>Dogyuun, shmup vertical Toaplan de 1992. Système d'évolution du vaisseau (tu changes de chasseur en ramassant des power-ups). Sprites énormes, boss démesurés, bande-son culte. Considéré comme un des chefs-d'œuvre Toaplan tardifs.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/dogyuun-image.png</image>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20260523T155433</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/outzone.zip</path>
+		<name>Out Zone</name>
+		<desc>Out Zone, run'n gun Toaplan de 1990 (rare exemple de jeu Toaplan qui n'est pas un shmup). Vue de dessus, fight à travers un monde post-apocalyptique cyberpunk avec arme améliorable, grenades. Punk et énergique.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/outzone-image.png</image>
+		<rating>0.2</rating>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Toaplan</developer>
+		<publisher>Toaplan</publisher>
+		<genre>Shooter</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20260523T155621</lastplayed>
+	</game>
+	<game>
+		<path>./toaplan_cave_stg/pinkswts.zip</path>
+		<name>Pink Sweets: Ibara Sorekara</name>
+		<desc>Pink Sweets: Ibara Sorekara, shmup vertical Cave de 2006, suite spirituelle d'Ibara mais avec style chibi mignon. Système Rose Cracker complexe et patterns ajustés. Moins militaire qu'Ibara, plus pop. Cult chez certains fans.</desc>
+		<image>~/.emulationstation/downloaded_images/arcade/pinkswts-image.png</image>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Cave</developer>
+		<publisher>AMI</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>2</players>
+		<playcount>1</playcount>
+		<lastplayed>20260523T155743</lastplayed>
+	</game>
+</gameList>
