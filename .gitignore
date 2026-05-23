@@ -49,12 +49,7 @@ __pycache__/
 runcommand.log
 es_log.txt
 
-# Credentials (NEVER commit) — sanitized versions are committed instead
-**/scraper.cfg.local
-
-# Scraper hash files (regenerated)
-hash.csv
-
-# Large auto-downloaded artwork that should be re-fetched, not stored
+# Auto-generated metadata (don't commit, re-scrape on demand if needed)
+gamelist.xml
 downloaded_images/
-covers-original/
+images/
