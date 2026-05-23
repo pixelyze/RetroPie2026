@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./Yoshi's Story (Europe) (En,Fr,De).zip</path>
+		<name>Yoshi's Story (Europe) (En,Fr,De)</name>
+		<playcount>2</playcount>
+		<lastplayed>20260521T115003</lastplayed>
+	</game>
+	<game>
+		<path>./Yoshi's Story (Europe) (En,Fr,De).n64</path>
+		<name>Yoshi's Story</name>
+		<desc>Reclaim the Super Happy Tree to restore happiness! Baby Bowser has taken the Super Happy Tree and put a spell on Yoshi Island. It's up to a few remaining Yoshis to restore everything to its rightful place as they run, ground-pound, flutter-jump, throw eggs, and traverse a colorful and crafted storybook-looking world. Complete a course in Story Mode, and then best your high score in Trial Mode!</desc>
+		<image>~/.emulationstation/downloaded_images/n64/Yoshi's Story (Europe) (En,Fr,De)-image.png</image>
+		<rating>0.65</rating>
+		<releasedate>19980310T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Action</genre>
+		<playcount>10</playcount>
+		<lastplayed>20260522T194052</lastplayed>
+	</game>
+</gameList>

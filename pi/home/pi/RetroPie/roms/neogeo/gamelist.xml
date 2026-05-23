@@ -1,0 +1,1215 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./2020bb.zip</path>
+		<name>2020 Super Baseball</name>
+		<desc>En 2020, le baseball a enfin évolué. Le baseball traditionnel n'existe plus, remplacé par la Super Baseball Association qui a fait du sport le plus populaire au monde. Mais en coulisses, l'association manipule chaque joueur via un ordinateur central pour décider en secret de l'issue des matchs. Lassés, certains joueurs débranchent l'équipement pour jouer un vrai match. Un affrontement loyal va enfin avoir lieu au Cyber Egg Stadium. 2020 Super Baseball est un jeu rythmé aux règles inédites, où vous choisissez parmi 12 joueurs (hommes, femmes ou robots) et renforcez votre équipe avec les bonus gagnés sur les attrapés spectaculaires.</desc>
+		<image>./images/Super Baseball 2020.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19911025T000000</releasedate>
+		<developer>Pallas</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Baseball</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./3countb.zip</path>
+		<name>3 Count Bout</name>
+		<desc>3 Count Bout est un jeu de catch en un-contre-un. Choisissez parmi dix catcheurs, chacun avec ses attaques signatures. Dix rounds vous attendent, chacun avec un adversaire de plus en plus coriace. Pour gagner, vous devez réduire la jauge de dégâts de l'adversaire à zéro à coups de morsures, de coups de pied et de prises spéciales — puis le clouer au sol pour le célèbre compte de trois. Inclut un mode versus et des combats en tag-team.</desc>
+		<image>./images/3 Count Bout.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19930423T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Wrestling</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sonicwi2.zip</path>
+		<name>Aero Fighters 2</name>
+		<desc>Aero Fighters 2 est un shoot'em up à scrolling vertical dans la lignée de 1942. Jusqu'à deux joueurs, 8 avions au choix avec chacun ses armes principales et secondaires uniques. Les power-ups améliorent la puissance et l'allure des tirs. Les bombes déclenchent une attaque spéciale qui nettoie l'écran. 10 stages au total (Japon, Brésil, Atlantique, USA, France, Australie, Himalaya, Mexique, Hawaï, Espace), chacun terminé par un combat de boss.</desc>
+		<image>./images/Aero Fighters 2.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19940826T000000</releasedate>
+		<developer>Video System</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sonicwi3.zip</path>
+		<name>Aero Fighters 3</name>
+		<desc>Aero Fighters 3 est un shoot'em up à scrolling vertical dans la lignée de 1942. Jusqu'à deux joueurs, 10 avions au choix avec leurs armes principales et secondaires. Les power-ups boostent la puissance et l'apparence des tirs. Les bombes nettoient l'écran. 8 stages répartis dans divers pays (Japon, Allemagne, Libye, Égypte, Pacifique, USA, Angleterre, France, Panama, Thaïlande, Ukraine, Atlantique, Espace), chacun avec son boss.</desc>
+		<image>./images/Aero Fighters 3.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19951117T000000</releasedate>
+		<developer>Video System</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./alpham2.zip</path>
+		<name>Alpha Mission II</name>
+		<desc>Le cauchemar lunaire de 200 ans de guerre spatiale était censé être terminé depuis ALPHA MISSION. Mais armé de technologies plus avancées, le maléfique Fulvar et sa Seven Star Alliance reviennent détruire toute planète sur leur chemin vers la cible ultime : la Terre ! Nous sommes en 2525. Aux commandes du nouveau chasseur SYD-FX, votre mission est d'utiliser tout votre arsenal pour débarrasser la galaxie de ce mal qui menace la Terre. Préparez-vous : vous n'en reviendrez peut-être jamais.</desc>
+		<image>./images/Alpha Mission II.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./androdun.zip</path>
+		<name>Andro Dunos</name>
+		<desc>L'invasion d'une force de vie inconnue s'aggrave. Personne ne sait si la ligne de défense ou le cœur de la base ennemie tombera en premier. Porteur des espoirs de l'humanité, le chasseur le plus avancé est dépêché dans l'espace multi-scrolling. Sept stages à scrolling horizontal, chacun terminé par un boss. Vous démarrez avec quatre armes principales, switchables d'un bouton — certaines plus puissantes que d'autres. À partir du niveau 2 d'une arme, maintenez le bouton tir 2 secondes pour lâcher un tir chargé plus dévastateur. À chaque mort, vous perdez un niveau de puissance sur les quatre armes. Si vous devez continuer, vous repartez avec l'arme principale au niveau 2 et les trois sous-armes au niveau 1.</desc>
+		<image>./images/Andro Dunos.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19920717T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./aof.zip</path>
+		<name>Art of Fighting</name>
+		<desc>L'histoire d'Art of Fighting se déroule en 1978. Ryo Sakazaki et Robert Garcia partent à la recherche de Yuri, la sœur de Ryo, enlevée par Mr. Big. Mr. Big a kidnappé Yuri pour appâter Takuma Sakazaki, père de Ryo et fondateur du Karaté Kyokugen, et aussi parce que Ryo a refusé de travailler pour Big. Après avoir vaincu Mr. Big, Ryo et Robert affrontent l'énigmatique Mr. Karate. L'histoire se termine sur un cliffhanger : Yuri s'apprête à révéler la véritable identité de Mr. Karate, qui n'est autre que leur père Takuma.</desc>
+		<image>./images/Art of Fighting.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19921211T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./aof2.zip</path>
+		<name>Art of Fighting 2</name>
+		<desc>Suite directe d'Art of Fighting et préquelle de Fatal Fury, ce deuxième opus révèle que Mr. Karate, le boss final du jeu précédent, n'était autre que Takuma Sakazaki, père de Ryo et Yuri, manipulé par Geese Howard, et que Mr. Big avait orchestré l'enlèvement de Yuri. La plupart des défauts du premier ont été corrigés : les coups spéciaux sont plus faciles à exécuter, et plusieurs personnages sont jouables en solo. Le casting d'origine est presque entièrement de retour, complété par Takuma Sakazaki, Yuri Sakazaki, Eiji Kisaragi (ennemi juré des Sakazaki), Temjin (routier mongol) et une version plus jeune de Geese Howard en boss final.</desc>
+		<image>./images/Art of Fighting 2.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19940311T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./aof3.zip</path>
+		<name>Art of Fighting 3 : The Path of the Warrior</name>
+		<desc>Troisième et dernier opus de la série Art of Fighting. L'intrigue ne suit plus Ryo Sakazaki mais son meilleur ami et rival Robert Garcia, parti au Mexique retrouver Freia Lawrence, une amie d'enfance qui l'a appelé à l'aide. Il fait le voyage sans l'aval de la Garcia Foundation, qui envoie l'agent Karman Cole pour le ramener. Mais Robert n'est pas le seul à chercher Freia... Dix personnages jouables aux styles distincts, un système de combat entièrement repensé basé sur combinaisons stick/boutons, et des graphismes et animations d'une qualité exceptionnelle.</desc>
+		<image>./images/Art of Fighting 3_ The Path of the Warrior.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19960426T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./bangbead.zip</path>
+		<name>Bang Bead</name>
+		<desc>Bang Bead est un jeu de raquette de 2001 développé par Visco exclusivement pour la borne Neo-Geo MVS. Il mélange les genres du Tennis de la Magnavox Odyssey, du Pong et du Breakout d'Atari, et du Spitball Sparky de Nintendo. Choisissez parmi 9 personnages et affrontez un autre joueur ou l'ordinateur. Détruisez les étoiles derrière l'adversaire puis envoyez la balle rebondissante au but pour gagner le round.</desc>
+		<image>./images/Bang bead.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./bstars2.zip</path>
+		<name>Baseball Stars 2</name>
+		<desc>Suite de Baseball Stars Professional, ce baseball arcade rythmé propose six équipes fictives, chacune avec ses forces et faiblesses. Deux difficultés : Débutant (le placement défensif est automatique) ou Exciting (jeu manuel). Mode solo en tournoi à 15 équipes ou multijoueur en versus. Règles classiques du baseball, mais avec des power-ups (lancers plus rapides, batte plus efficace) et la possibilité de remplacer des joueurs (3 max par match). Graphismes 2D avec cinématiques style BD pour les actions spectaculaires.</desc>
+		<image>./images/Baseball Stars 2.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19920428T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./bstars.zip</path>
+		<name>Baseball Stars Professional</name>
+		<desc>Baseball Stars Professional est la suite arcade de Baseball Stars sur NES, dans un style BD. Choisissez parmi des équipes farfelues comme les Celestial Planets, Heavenly Bodies, Shadow Demons, Battle Knights ou Fabulous Superstars. Sélectionnez votre stade : le SNK Stadium ou le SNK Dome (mêmes dimensions, capacité différente). Règles classiques du baseball. Mode versus deux joueurs.</desc>
+		<image>./images/Baseball Stars Professional.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./blazstar.zip</path>
+		<name>Blazing Star</name>
+		<desc>Suite non officielle de Pulstar, Blazing Star est à nouveau un shoot'em up à scrolling horizontal. À un ou deux joueurs, vous progressez à travers les niveaux, chacun terminé par un boss, dans l'espoir de sauver l'humanité. Six vaisseaux au choix, chacun avec son pilote (dont quatre femmes), ses armes et caractéristiques de mouvement. Chaque vaisseau a ses types de tirs propres, plus un tir standard, un tir chargé (plus puissant) et un tir éclaté (le tir chargé peut être divisé en plusieurs balles, abaissant la puissance unitaire mais élargissant la zone de tir).</desc>
+		<image>./images/Blazing Star.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Yumekobo</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./bjourney.zip</path>
+		<name>Blue's Journey</name>
+		<desc>La planète Raguy était jadis belle et paisible, jusqu'à l'invasion de la tribu Daruma qui a pollué les villes et asservi les habitants. Blue est convoqué pour libérer Raguy. Sa seule arme : une feuille qu'il utilise comme un fouet pour assommer les Darumas et les projeter sur les autres. En chemin, ramassez des fleurs à dépenser en boutique pour des objets utiles (miel de fleurs pour l'endurance, palmes, coffre lumineux, ocarinas...). Plus tard, le marchand peut chanter pour briser les malédictions des sorcières. Sortez de chaque stage en grimpant sur une plante géante — plus haut vous êtes, plus de points. Tous les deux stages, après le boss, un personnage en costume de diable vous propose un cadeau. Attention : le temps est limité.</desc>
+		<image>./images/Blue_s Journey.jpg</image>
+		<rating>0.5</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./breakrev.zip</path>
+		<name>Breakers Revenge</name>
+		<desc>8 personnages jouables s'affrontent pour devenir maître du Tae Kwon Do ! Après avoir vaincu l'extravagant Master Taekuk, ce dernier devient lui aussi sélectionnable pour affronter le boss final Karate Kenji.</desc>
+		<image>./images/Breakers Revenge.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19980703T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./burningf.zip</path>
+		<name>Burning Fight</name>
+		<desc>La famille Castella de Metro City s'attaque à la paisible ville d'Osaka aux côtés du violent groupe japonais Heiwa-gumi. Les détectives de Metro City envoient deux durs à cuire, Duke et Billy, au Japon. Soutenus par le célèbre détective japonais Ryu, ils foncent dans la forteresse ennemie. Violence sans pitié sous les néons d'Osaka — verra-t-on enfin la fin de cette guerre ? Burning Fight est un beat'em up à scrolling horizontal à la Final Fight. Aux commandes de Duke, Billy ou Ryu, frayez-vous un chemin à travers Osaka. Au début, seuls vos poings comptent, mais en cassant cabines téléphoniques et panneaux, vous récupérez des armes et de la vie. Chaque zone se termine par un boss.</desc>
+		<image>./images/Burning Fight.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19910809T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./crsword.zip</path>
+		<name>Crossed Swords</name>
+		<desc>Incarnez un chevalier qui parcourt la campagne pour combattre monstres et brigands à l'épée et au bouclier. Pendant les combats, la vue passe en pseudo-première personne où votre chevalier est dessiné en contour, vous laissant voir les créatures que vous affrontez. Les ennemis vaincus lâchent argent et power-ups. Sept chapitres au total, chacun (sauf un) débutant chez un marchand où vous achetez vos armes. Des chemins alternatifs vous mènent à différentes parties du jeu. Vous pouvez démarrer à l'un des trois premiers chapitres.</desc>
+		<image>./images/Crossed Swords.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19911001T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Adventure</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./crswd2bl.zip</path>
+		<name>Crossed Swords II</name>
+		<desc>Crossed Swords II est un Hack 'n Slash sorti en 1995 par ADK exclusivement sur Neo Geo CD. Suite de Crossed Swords (1991). Cette version est un hack non officiel du CD pour le faire tourner sur Neo Geo MVS. Le gameplay reprend celui du premier : vue à la première personne avec une silhouette de votre personnage à la Punch-Out!! Nouveauté : un bouton de saut/dash qui ajoute mobilité et esquive. Trois personnages au choix — le Chevalier (puissant mais lent), la Danseuse (rapide mais fragile), le Ninja (équilibré). Deux modes : Nausizz Counterattack (histoire principale) et Karividu Arena (mode survie). Histoire : des décennies après la défaite du messager des ténèbres Nausizz, son château démoniaque resurgit des enfers et ses hordes menacent à nouveau le royaume de Belkana. Trois guerriers se rassemblent pour mettre fin à son règne de terreur.</desc>
+		<image>./images/Crossed Swords 2.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19950205T000000</releasedate>
+		<developer>Neobitz</developer>
+		<publisher>SNK</publisher>
+		<genre>Adventure</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./doubledr.zip</path>
+		<name>Double Dragon</name>
+		<desc>Sorti en parallèle du film du même nom et vaguement basé sur son histoire, cet opus de Double Dragon abandonne le traditionnel beat'em up pour un pur jeu de combat un-contre-un. Dix personnages au choix dont Billy et Jimmy. Décors interactifs colorés, zoom dynamique, coups spéciaux exagérés et — grâce au double saut, aux combos, aux charges pour le joueur en infériorité et aux counter hits — beaucoup de profondeur tactique.</desc>
+		<image>./images/Double Dragon.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19950331T000000</releasedate>
+		<developer>Technos Japan</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./eightman.zip</path>
+		<name>Eight Man</name>
+		<desc>Le super-héros doit empêcher la destruction d'une ville par un robot géant et son créateur. Incarnez Eightman (ou Nineman) : déplacez-vous à gauche/droite en frappant les ennemis et affrontez un boss en fin de niveau. Dans certains niveaux, poursuivez un véhicule pendant que les ennemis vous sautent dessus. Les power-ups renforcent vos coups et vous donnent des bombes qui frappent tous les ennemis. À deux joueurs, une étincelle relie les héros et booste la puissance des bombes.</desc>
+		<image>./images/Eight Man.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19911110T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./fatfury1.zip</path>
+		<name>Fatal Fury : King of Fighters</name>
+		<desc>Southtown City accueille le tournoi King of Fighters. Andy et Terry Bogard y participent car le remporter est leur seule chance de vaincre Geese Howard, qui contrôle Southtown et a tué leur père il y a plusieurs années. Joe Higashi, kickboxer japonais, est également de la partie. Choisissez Joe, Andy ou Terry, visitez plusieurs lieux de Southtown City et remportez le tournoi ! Fatal Fury est un jeu de combat 2D et le premier d'une longue série de jeux un-contre-un de SNK. Conversion de la borne d'arcade originale. Ce premier opus n'a pas encore le célèbre mode pseudo-3D (qui permet de bouger entre premier et arrière-plan). Mode versus 2 joueurs inclus.</desc>
+		<image>./images/Fatal Fury.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19911220T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./fatfury3.zip</path>
+		<name>Fatal Fury 3: Road to the Final Victory</name>
+		<desc>Adaptation du jeu de combat Neo-Geo. Combat un-contre-un 2D à scrolling avec aspects pseudo-3D (permettant aux joueurs d'esquiver prises, projections et autres attaques). Fait partie du panthéon SNK de jeux de combat aux univers interconnectés.</desc>
+		<image>./images/Fatal Fury 3_ Road to the Final Victory.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19950421T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./fatfursp.zip</path>
+		<name>Fatal Fury Special</name>
+		<desc>Fatal Fury Special est une version améliorée de Fatal Fury 2, jeu de combat 2D un-contre-un de SNK. Conversion du jeu d'arcade de 1993 du même nom. L'objectif reste de remporter le tournoi en vainquant tous les combattants jusqu'au boss final Wolfgang Krauser. Roster élargi. Nouveau mode Count Down (vaincre un maximum d'adversaires en 3 minutes). Palettes de couleur supplémentaires pour chaque personnage. Graphismes de décors améliorés. Support Dolby Surround.</desc>
+		<image>./images/Fatal Fury Special.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19931222T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./ganryu.zip</path>
+		<name>Ganryu</name>
+		<desc>Un mois après avoir vaincu son ennemi juré Kojiro, Musashi se rend à Kyoto où l'attend sa bien-aimée Otsu. Mais une vague d'enlèvements orchestrée par un mystérieux groupe de ninjas frappe la région, et Otsu fait partie des disparues. Quel est leur véritable but ? Le temps des combats revient pour Musashi ! Guidez Musashi ou sa sœur Suzame à travers plusieurs lieux pour vaincre les hordes de ninjas, sabre au poing. Power-ups d'armes et bonus de vie à ramasser. Sautez haut et utilisez votre grappin pour atteindre des plafonds ou des objets éloignés. Chaque zone se termine par un boss. Cinématiques entre les lieux.</desc>
+		<image>./images/Ganryu.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./gpilots.zip</path>
+		<name>Ghost Pilots</name>
+		<desc>Ghost Pilots est un shoot'em up vertical militaire où vous abattez des chasseurs ennemis à coups de tirs et de bombes. Une fois assez d'avions détruits, un boss vous barre la route. Après certains stages, vous choisissez votre itinéraire. Les power-ups augmentent votre puissance de feu et les étoiles rapportent des points bonus.</desc>
+		<image>./images/Ghost Pilots.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kabukikl.zip</path>
+		<name>Far East of Eden: Kabuki Klash</name>
+		<desc>Kabuki Klash est un jeu de combat 2D mettant en scène les personnages de la célèbre série de RPG japonais Tengai Makyou (Far East of Eden). Les héros des trois premiers Tengai Makyou participent à un tournoi pour déterminer le meilleur combattant de la terre magique de Jipang (très inspirée du Japon médiéval). Le roster inclut Ziria, Manjimaru, Kabuki, Orochimaru et d'autres — 8 personnages jouables au total. Coups de poing, coups de pied, ou attaques spéciales qui consomment la jauge de magie. Des objets aléatoires (potions de soin entre autres) tombent sur l'arène pendant les combats.</desc>
+		<image>./images/Far East of Eden_ Kabuki Klash.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19950728T000000</releasedate>
+		<developer>Racdym</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./karnovr.zip</path>
+		<name>Karnov's Revenge</name>
+		<desc>Karnov's Revenge est un clone 2D de Street Fighter II par Data East. Choisissez parmi 13 combattants du monde entier, chacun avec ses coups et attaques spéciales. Comme d'habitude : deux rounds par stage, l'objectif est de vider la jauge d'énergie adverse. En cas d'égalité après deux rounds, un troisième est joué. Si le temps s'écoule, le joueur ayant le moins d'énergie perd.</desc>
+		<image>./images/Karnov_s Revenge _ Fighter_s History Dynamite.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19940428T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kotm.zip</path>
+		<name>King of the Monsters</name>
+		<desc>King of the Monsters est un jeu de combat à deux joueurs (ou solo contre l'ordinateur) où vous incarnez deux monstres gigantesques (façon Godzilla) qui s'affrontent dans différents quartiers urbains. La ville est progressivement détruite pendant que les créatures se battent. On peut interagir avec le décor : ramassez bateaux et autres objets pour les balancer sur l'adversaire.</desc>
+		<image>./images/King of the Monsters.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kotm2.zip</path>
+		<name>King of the Monsters 2 : The Next Thing</name>
+		<desc>King of the Monsters 2 reprend le principe du premier. Choisissez parmi trois monstres : un grand lézard, un singe robotique géant et un humain mutant. Traversez chaque ville en détruisant tout sur votre passage — avions, immeubles, autres créatures. Certains immeubles révèlent des power-ups qui boostent votre personnage. À la fin de chaque ville, un boss vous attend. Entre les zones, de courts stages où vous combattez un second monstre pour des points bonus, ou des chutes sous-marines où vous récoltez points et bonus.</desc>
+		<image>./images/King of the Monsters 2_ The Next Thing.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19920601T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./lresort.zip</path>
+		<name>Last Resort</name>
+		<desc>Last Resort est un shoot'em up horizontal à 1-2 joueurs où vous pilotez un vaisseau spatial à travers des paysages urbains et des terres dévastées qui défilent, en détruisant des hordes d'ennemis (mécaniques ou organiques), incluant d'énormes guardians en milieu et fin de niveau. Les power-ups dotent votre vaisseau d'un drone mobile chargeable et tirable, ou ancrable pour servir de canon supplémentaire ou de bouclier. Clone évident de R-Type (1 et 2), mais avec des graphismes et un son nettement supérieurs.</desc>
+		<image>./images/Last Resort.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19920424T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./lbowling.zip</path>
+		<name>League Bowling</name>
+		<desc>Les pistes sont bondées chaque soir pour des soirées Big Time Pin Slammin' ! Choisissez votre bowler droitier ou gaucher, le poids de votre boule, et maîtrisez la technique des pros avec une grande variété de lancers contrôlables. Servez-vous une boisson et plongez dans ce sport indoor comme jamais !</desc>
+		<image>./images/League Bowling.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Bowling</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./magdrop2.zip</path>
+		<name>Magical Drop II</name>
+		<desc>Dans Magical Drop II, vous contrôlez un clown qui attrape et lance des bulles colorées. Alignez trois bulles de la même couleur ou plus verticalement pour les faire éclater et nettoyer l'écran. Vous pouvez tenir plusieurs bulles de la même couleur d'un coup et déclencher des combos en chaîne. Bulles spéciales difficiles à enlever et power-ups qui nettoient des rangées entières. Trois modes : Survie (flot infini de plus en plus rapide), Puzzle (temps limité pour vider un set fixe), VS (duel split-screen contre l'ordi ou un ami, chaque personnage avec ses objets spéciaux).</desc>
+		<image>./images/Magical Drop 2.jpg</image>
+		<rating>0.55</rating>
+		<releasedate>19961124T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>SNK</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./magdrop3.zip</path>
+		<name>Magical Drop III</name>
+		<desc>Troisième opus de la série puzzle frénétique Magical Drop. Aux commandes d'un clown qui propulse des billes vers le haut dans une grappe de billes multicolores, rochers et cristaux. Le but : aligner 3+ billes de même couleur pour les enlever, mais vous pouvez en attraper plusieurs d'un coup pour créer de longs combos et débloquer des blocs spéciaux. Modes solo ou versus (choix de personnage façon jeu de combat, chacun avec ses contre-attaques et capacités). Sur PSX, le premier Magical Drop était inclus sur un second disque.</desc>
+		<image>./images/Magical Drop III.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>Data East</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./maglord.zip</path>
+		<name>Magician Lord</name>
+		<desc>Magician Lord vous met dans la peau d'Elta, un magicien chargé de récupérer les huit livres de sagesse des griffes d'Az Atorse, dieu de la destruction. En ramassant les bons power-ups, vous vous transformez en différents personnages : Rajin, Samurai, Waterman, Shinobi, Poseidon, Dragon Warrior — chacun avec ses pouvoirs uniques. Huit zones au total, chacune se concluant par un guardian puis le boss final (essentiellement des incarnations d'Atorse). L'un des premiers jeux à démontrer les capacités graphiques de la Neo Geo.</desc>
+		<image>./images/Magician Lord.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./matrim.zip</path>
+		<name>Matrimelee</name>
+		<desc>Le roi d'un certain royaume cherche un successeur digne du trône et le mari idéal pour sa petite fille (ou une femme belle et forte pour son fils aîné). Il organise donc un tournoi de combat dont le prix est la main de la princesse et la succession au trône.</desc>
+		<image>./images/Matrimelee.jpg</image>
+		<rating>0.85</rating>
+		<releasedate>20030529T000000</releasedate>
+		<developer>Noise Factory</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./mslug.zip</path>
+		<name>Metal Slug : Super Vehicle-001</name>
+		<desc>Metal Slug, sorti à l'origine sur Neo Geo, est un shoot'em up à scrolling horizontal. Vous incarnez un soldat (ou deux) face à une armée gigantesque. Chaque niveau consiste à avancer en pulvérisant tout ce qui bouge, en ramassant des power-ups (avec un large arsenal disponible). Chaque niveau se termine par un boss gigantesque. Le port PlayStation ajoute des bonus : une école de combat où le joueur peut s'affronter pour le meilleur temps sur chaque niveau, et une galerie d'art.</desc>
+		<image>./images/Metal Slug.jpg</image>
+		<rating>0.9</rating>
+		<releasedate>19960524T000000</releasedate>
+		<developer>Nazca</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./mslug3.zip</path>
+		<name>Metal Slug 3</name>
+		<desc>Dans le troisième opus de la série Metal Slug, le Général Morden est de retour avec un plan pour établir un nouvel ordre mondial. Guidez l'un des héros — Marco, Tarma, Eri ou Fio — à travers des niveaux à scrolling horizontal aux thèmes uniques, peuplés d'innombrables ennemis et de boss difficiles. Vous libérez des otages et chevauchez d'étranges véhicules : chameaux, éléphants, tanks, robots. La version Xbox ajoute des modes supplémentaires (Storming the Mothership, Chubby Isle Paradiso) à débloquer en terminant les cinq stages arcade. Mode coop inclus mais pas de multijoueur en ligne. La seule fonction Xbox Live disponible est la comparaison de scores solo.</desc>
+		<image>./images/Metal Slug 3.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>20010917T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./mslug4.zip</path>
+		<name>Metal Slug 4</name>
+		<desc>Le 5ème épisode de la série de shoot arcade la plus célèbre arrive avec son gameplay classique inchangé, une nouvelle arme, 6 nouveaux véhicules et 2 nouveaux soldats. La grande nouveauté est le système Metalish : ramassez certains emblèmes en forme de bouclier pour afficher une barre de temps en haut de l'écran. Pendant ce laps, abattez un maximum d'ennemis rapidement — selon votre performance, vous recevrez un badge bonus ajouté à votre score. Si vous mourez, le bonus disparaît.</desc>
+		<image>./images/Metal Slug 4.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>20020612T000000</releasedate>
+		<developer>MEGA Enterprise</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./mslug5.zip</path>
+		<name>Metal Slug 5</name>
+		<desc>Le dernier opus de la série de shoot arcade la plus célèbre apporte de nombreux changements : cette fois, vous n'affronterez plus l'armée de Morden mais un nouveau groupe d'ennemis, l'Armée Ptoléméenne. Plus de contenu : 3 armes et 2 véhicules d'opus précédents réintégrés, ainsi que 3 véhicules totalement inédits. Nouveauté majeure : un mouvement de glissade — appuyez sur B en position accroupie pour glisser au sol brièvement. Vous ne pouvez plus lancer de grenades, mais l'arme principale fonctionne normalement.</desc>
+		<image>./images/Metal Slug 5.jpg</image>
+		<rating>0.85</rating>
+		<releasedate>20040217T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./mslugx.zip</path>
+		<name>Metal Slug X : Super Vehicle-001</name>
+		<desc>Sautez ! Tirez ! Esquivez ! Le moment de tester vos réflexes est revenu ! Dispersez les vagues d'ennemis avec une puissance de feu triplée (comparée aux précédents jeux SNK). Une fête de destruction éblouissante, plongez dans l'univers Metal Slug, si vous l'osez !</desc>
+		<image>./images/Metal Slug X_ Super Vehicle - 001.jpg</image>
+		<rating>0.9</rating>
+		<releasedate>19990527T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./mutnat.zip</path>
+		<name>Mutation Nation</name>
+		<desc>Les Slums... un quartier complètement oublié. Personne n'imagine la cruauté infligée à ces innocents transformés en horribles créatures mutantes par des expérimentations génétiques. Ils ont envahi et pris le contrôle total de la ville. Mutation Nation est un jeu d'action 1-2 joueurs où vous contrôlez votre héros pour démolir tout mutant sur votre route, à coups de poings ou avec l'une des quatre attaques spéciales. Un boss vous attend à la fin de chaque zone.</desc>
+		<image>./images/Mutation Nation.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19920417T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./neobombe.zip</path>
+		<name>Neo Bomberman</name>
+		<desc>Dans Neo Bomberman, éliminez tous les ennemis du niveau pour passer au suivant. Posez des bombes pour faire exploser les blocs sur votre chemin et anéantir les ennemis. Certains blocs cachent des power-ups : plus de bombes, plus de vies, plus de temps, détonation manuelle, plus grande zone d'explosion, vitesse accrue. Dans certains niveaux, des œufs apparaissent et donnent un oiseau-monture qui encaisse un coup supplémentaire sans perdre de vie.</desc>
+		<image>./images/Neo Bomberman.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>Hudson Soft</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./neodrift.zip</path>
+		<name>Neo Drift Out : New Technology</name>
+		<desc>Neo Drift Out est un jeu de rallye sur Neo Geo avec 3 véhicules (Toyota Celica, Subaru Impreza, Mitsubishi Lancer) et 6 courses dans des environnements variés. La conduite se fait exclusivement en drift et chaque course doit être terminée dans le temps imparti pour débloquer la suivante.</desc>
+		<image>./images/Neo Drift Out.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./neomrdo.zip</path>
+		<name>Neo Mr. Do!</name>
+		<desc>Neo Mr. Do! est une version améliorée du classique Mr. Do!, avec des graphismes nettement meilleurs, un son stéréo et des intermèdes débloqués entre les zones. Vous pouvez aussi accéder aux bonus stages où le but est d'atteindre la sortie en lâchant soigneusement des pommes pour créer un chemin. Ces bonus stages se débloquent en tuant tous les ennemis à l'écran (plutôt qu'en ramassant tous les objets en groupes).</desc>
+		<image>./images/Neo Mr. Do!.jpg</image>
+		<rating>0.95</rating>
+		<releasedate>19970926T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./turfmast.zip</path>
+		<name>Neo Turf Masters</name>
+		<desc>Neo Turf Masters est un jeu de golf jouable dans trois pays : USA, Allemagne et Japon. 18 trous par parcours comme dans la vraie vie, soit 54 trous au total. Mode versus à deux joueurs et trois modes solo. Six personnages au choix avec leurs forces et faiblesses. Comme la plupart des golfs vidéoludiques, jouez au click sur une carte en vue de dessus pour viser, puis ajustez hook, slice et puissance. En versus, gagnez des super-clubs à usage unique, échangeables entre amis.</desc>
+		<image>./images/Neo Turf Masters.jpg</image>
+		<rating>0.9</rating>
+		<releasedate>19960301T000000</releasedate>
+		<developer>Nazca</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Golf</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./ncombat.zip</path>
+		<name>Ninja Combat</name>
+		<desc>Ninja Combat vous plonge en pleine — vous l'aviez deviné — invasion ninja ! Le clan Kage Ichizoku a fait surgir une tour géante au cœur de la ville, et c'est à nos héros Joe (Joueur 1) et Hayabusa (Joueur 2) de les arrêter. Les deux personnages attaquent à coups de shurikens améliorables et peuvent lâcher une attaque spéciale puissante qui élimine plusieurs ennemis à l'écran ou inflige de gros dégâts aux boss — mais consomme un quart de votre vie.</desc>
+		<image>./images/Ninja Combat.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>Alpha Denshi</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./ncommand.zip</path>
+		<name>Ninja Commando</name>
+		<desc>La Mars Corporation a causé une faille dans le continuum temporel. Les Ninja Commandos doivent traquer Spider, chef de la MC, et mettre fin à ses agissements. Choisissez parmi trois Ninja Commandos et combattez à travers différentes époques : Préhistoire, Égypte antique, Guerre Civile Japonaise. Chaque ninja a son style d'attaque propre et un super-pouvoir ninja unique. Cassez les caisses pour révéler des power-ups qui améliorent vos armes. Les boss sont des figures historiques surpuissantes : dinosaure, samouraï médiéval, pharaon égyptien... Cinématiques entre les époques.</desc>
+		<image>./images/Ninja Commando.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19920529T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./overtop.zip</path>
+		<name>Over Top</name>
+		<desc>En 1991, ADK (alors Alpha team) sortait Thrash Rally sur Neo Geo. Sympa à jouer mais célèbre pour ses graphismes affreux. Cinq ans plus tard, ADK récidive avec Overtop, un autre jeu de rallye "attention au prochain virage !". Cette fois, presque tout est réussi : graphismes superbes, son correct, beaucoup de véhicules, et la jouabilité excellente de son prédécesseur préservée.</desc>
+		<image>./images/Over Top.jpg</image>
+		<rating>0.9</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Racing, Driving / Racing</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./panicbom.zip</path>
+		<name>Panic Bomber</name>
+		<desc>Ce jeu solo consiste à affronter neuf adversaires en duels avec écrans séparés. Chacun dans son terrain doit empiler des blocs composés de trois casques colorés. Comme Tetris, vous pouvez les pivoter, déplacer ou accélérer leur chute. Trois casques identiques alignés horizontalement, verticalement ou en diagonale explosent et génèrent une bombe dans le terrain. En disparaissant, ils peuvent déclencher des chain reactions (les blocs au-dessus tombent). Après un certain nombre de blocs supprimés, une bombe active apparaît : placez-la pour maximiser les explosions sur votre tableau.</desc>
+		<image>./images/Panic Bomber.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19950118T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>Hudson Soft</publisher>
+		<genre>Puzzle / Fall</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./preisle2.zip</path>
+		<name>Prehistoric Isle 2</name>
+		<desc>Différents types de dinosaures ont surgi : des grands, des petits, certains ont même des ailes ! Votre mission : éliminer ces bêtes primitives de la ville et secourir tous les citoyens piégés ! À un ou deux joueurs, pilotez un hélicoptère de combat et annihilez ces monstres préhistoriques. Le jeu se compose de niveaux à scrolling horizontal dans divers environnements : ville, mer, jungle. Sauvez aussi les civils en détresse dès que possible.</desc>
+		<image>./images/Prehistoric Isle 2.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19990927T000000</releasedate>
+		<developer>Yumekobo</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./pulstar.zip</path>
+		<name>Pulstar</name>
+		<desc>Une menace alien plane sur la galaxie et seuls vous et votre fidèle vaisseau star fighter pouvez la défaire. Pulstar est un shoot'em up 2D à scrolling horizontal où vous traversez des stages remplis de vagues d'ennemis acharnés. Améliorez vos armes principales en ramassant des power-ups et chargez l'énergie pour lâcher des attaques surchargées (au prix de la consommation des power-ups). Votre vaisseau dispose en permanence d'un drone "option" qui flotte autour et se positionne en plusieurs configurations pour protéger ou augmenter la puissance de feu. Bien que totalement 2D, le jeu utilise des sprites pré-rendus en 3D et inclut des cinématiques entièrement animées entre chaque niveau. Mode deux joueurs supporté.</desc>
+		<image>./images/Pulstar.jpg</image>
+		<rating>0.85</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Aicom Corporation</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Horizontal</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./pbobblen.zip</path>
+		<name>Bust-A-Move</name>
+		<desc>Puzzle Bobble (connu sous le nom de Bust-A-Move hors du Japon) est un spin-off de la série Bubble Bobble, reprenant des thèmes du jeu original (ennemis piégés dans des bulles par le duo de mignons dinosaures Bub et Bob qu'il faut éclater). Le but est de vider un tableau de bulles colorées en tirant d'autres bulles avec un angle, pour faire correspondre 3 bulles de même couleur ou plus. Son animation et sa musique japonaise mignonnes, combinées à ses mécaniques de jeu et level designs, en ont fait un succès en arcade et engendré de nombreuses suites et portages.</desc>
+		<image>./images/Puzzle Bobble.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19941221T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Taito</publisher>
+		<genre>Puzzle / Throw</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./pbobbl2n.zip</path>
+		<name>Bust-A-Move Again</name>
+		<desc>Bub et Bob sont de retour ! Comme un Tetris à l'envers, vous tirez des bulles vers un ensemble de bulles colorées coincées dans un plafond qui descend, en essayant de les associer par groupes de trois ou plus pour les faire disparaître. Cette édition contient des défis puzzle, du multijoueur et des stages classiques progressifs.</desc>
+		<image>./images/Puzzle Bobble 2.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Taito</publisher>
+		<genre>Puzzle / Throw</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./rotd.zip</path>
+		<name>Rage of the Dragons</name>
+		<desc>Initialement conçu par Evoga comme une suite du jeu de combat Double Dragon de 1995 (rebadgé en hommage après l'échec des négociations sur les droits), Rage of the Dragons est un jeu de combat 2-contre-2 en tag-team dans le même style artistique que le Sengoku 3 de Noise Factory. L'intrigue suit plusieurs paires d'artistes martiaux et d'individus aux pouvoirs surnaturels, chacun ayant ses propres motivations pour se battre à Sunshine City. Certains combattants exploitent la puissance d'esprits dragons (les frères Billy et Jimmy Lewis contrôlent les Dragons Bleu et Rouge, l'antagoniste principal Johann contrôle le Dragon Noir).</desc>
+		<image>./images/Rage of the Dragons.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>20020920T000000</releasedate>
+		<developer>Evoga / Playmore</developer>
+		<publisher>Playmore</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./rbff1.zip</path>
+		<name>Real Bout Fatal Fury</name>
+		<desc>Quatrième opus de la série de combat Fatal Fury. Vous pouvez désormais détruire des objets dans les arènes, et les combattants de Fatal Fury 2 reviennent : Terry Bogard, Andy Bogard, Joe Higashi, Franco Bash, Mai Shiranui, Bob Wilson, Geese Howard, Billy Kane, Hon-Fu, Ryuji Yamazaki, Sokaku Mochizuki, Blue Mary, Kim Kaphwan, Jin Chonrei, Jin Chonshu et Duck King.</desc>
+		<image>./images/Real Bout Fatal Fury.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19960126T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./rbff2.zip</path>
+		<name>Real Bout Fatal Fury 2 : The Newcomers</name>
+		<desc>La série Fatal Fury de SNK en est à son 7ème épisode avec son lot d'innovations et de changements significatifs. Côté personnages : les 20 combattants du précédent opus reviennent avec de nouveaux artworks et des stages entièrement redessinés, ainsi que des coups remodelés (ou inédits). Le système de combat traditionnel évolue : suppression du Rank System (SSS, SS, S, AAA...) et des objets cassables au sol. Le système des deux plans de combat (premier plan / arrière-plan) reste semi-intact — certains terrains (comme celui de Cheng Sinzan) n'utilisent qu'un seul plan, forçant l'usage de la défense de base. Mais la grande nouveauté (d'où le sous-titre The Newcomers) ce sont deux nouveaux personnages : Rick Strowd, mystérieux combattant au style atypique, et Li Xiangfei, jeune chinoise spécialiste des arts martiaux.</desc>
+		<image>./images/Real Bout Fatal Fury 2_ The Newcomers.jpg</image>
+		<rating>0.95</rating>
+		<releasedate>19980429T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./rbffspec.zip</path>
+		<name>Real Bout Fatal Fury Special</name>
+		<desc>Suite de Real Bout Fatal Fury, sixième épisode de la série. 20 personnages au compteur (Terry Bogard, Andy Bogard, Joe Higashi, Mai Shiranui, Tung Fu Rue, Cheng Chinzan, Laurence Blood, Wolfgang Krauser, Duck King, Kim Kaphwan, Blue Mary, Hon-Fu, Bob Wilson, Sokaku Mochizuki, Franco Bash, Ryuji Yamazaki, Jin Chonshu, Jin Chonrei, Billy Kane et Geese Howard) avec des apparences à 100% remodelées. Le jeu conserve aussi la possibilité de détruire certains éléments des arènes.</desc>
+		<image>./images/Real Bout Fatal Fury Special.jpg</image>
+		<rating>0.95</rating>
+		<releasedate>19970228T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./roboarmy.zip</path>
+		<name>Robo Army</name>
+		<desc>Un savant fou décide de créer une armée de robots pour détruire la ville, capturer les habitants et utiliser leur cerveau pour fabriquer encore plus de robots et conquérir le monde. Contrôlez l'un des deux robots qui utilisent leurs poings et attaques spéciales pour affronter l'armée à travers un stage jungle et divers immeubles de la ville en ruine. Les robots et chiens-robots laissent parfois tomber des bras ou barres de métal utilisables comme armes. Chaque zone se termine par un boss à abattre.</desc>
+		<image>./images/Robo Army.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19911220T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./samsho.zip</path>
+		<name>Samurai Shodown</name>
+		<desc>Dans le Japon ancien, un homme nommé Shiro Tokisada Amakusa prêche une religion hérétique. Personne ne sait qu'Amakusa est en réalité un serviteur du maléfique Ambrosia, qui a pris possession de son corps. Ambrosia veut plonger le monde dans les ténèbres. Choisissez parmi 12 guerriers (et 3 personnages bonus) pour combattre l'honneur de détruire Amakusa et accomplir votre mission.</desc>
+		<image>./images/Samurai Shodown.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19930811T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./samsho2.zip</path>
+		<name>Samurai Shodown II</name>
+		<desc>L'une des séries de combat légendaires de SNK est de retour ! Dans Samurai Shodown II, prenez le rôle de l'un des 15 guerriers et frayez-vous un chemin à travers le pays pour vaincre la maléfique Mizuki ! Tranchez, frappez, découpez vos adversaires en deux... faites ce qu'il faut... vivez par le sabre, et mourez par sa lame.</desc>
+		<image>./images/Samurai Shodown II.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19941202T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./samsho3.zip</path>
+		<name>Samurai Shodown III</name>
+		<desc>Les 12 samouraïs (et ninjas) d'élite sont de retour, cette fois pour répondre à la menace du démon Zankuro Minazuki. Le sabreur possédé a massacré des innocents sur son passage, mais n'a pas pu lever sa lame face aux cris d'un nourrisson. Jurant de ne plus jamais verser de sang innocent, il s'en prend à ceux qui vivent par le sabre... mais le chasseur devient la proie. Ce troisième opus introduit 2 techniques différentes pour chaque personnage : la version Slash (les coups d'origine) et la version Bust (la version plus sombre de chaque personnage).</desc>
+		<image>./images/Samurai Shodown III.jpg</image>
+		<rating>0.85</rating>
+		<releasedate>19951201T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./samsho4.zip</path>
+		<name>Samurai Shodown IV : Amakusa's Revenge</name>
+		<desc>Apportant un nouveau souffle à la série de combat au sabre de SNK, ce 4ème opus marque le retour de 3 personnages classiques (Yagyu Jubei, Charlotte et Tam Tam, avec leurs nouveaux atouts), introduit 2 nouveaux venus (les frères Sogetsu Kazama et Kazuki Kazama) et propose de nouveaux décors. Malgré ces petites améliorations, le jeu a préservé (et beaucoup amélioré) de nombreux éléments qui ont fait de Samurai Shodown III: Blades of Blood un titre très populaire — comme l'esquive et le choix entre deux versions de chaque combattant : la standard et une alternative au style sombre (SLASH et BUST respectivement). Pour plus d'action dans les combats, les No Contest Moves sont introduits : fonctionnant à la manière (et sous certaines conditions) des nombreux jeux Mortal Kombat, votre combattant exécutera un coup ultime de boucherie sur un adversaire étourdi.</desc>
+		<image>./images/Samurai Shodown IV_ Amakusa_s Revenge.jpg</image>
+		<rating>0.95</rating>
+		<releasedate>19961129T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./samsh5fe.zip</path>
+		<name>Samurai Shodown V Special</name>
+		<desc>Une rencontre prédestinée de 28 féroces guerriers s'ouvre sur une série de duels à mort. Ces individus confient leur destin à leur habileté et leurs armes. Pour ceux qui ne sont pas à la hauteur, une fin chérie au combat est leur seul espoir. Les vingt-huit samouraïs s'affrontent dans un titre épique.</desc>
+		<image>./images/Samurai Shodown V Special.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>20040715T000000</releasedate>
+		<developer>Yuki Enterprise</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sengoku.zip</path>
+		<name>Sengoku</name>
+		<desc>Beat'em up 2D à scrolling horizontal, Sengoku vous met dans la peau de deux combattants renégats venus latter les nombreux gangs qui menacent les villes post-apocalyptiques du futur. Malheureusement pour eux, ils se retrouvent pris dans une distorsion temporelle orchestrée par le maléfique Nobunaga, qui tente d'envahir l'époque avec des guerriers mythiques et créatures de la période Sengoku japonaise. Le jeu vous fait voyager de la ville à un monde spirituel où vous combattez toutes sortes de figures mythiques japonaises, et libérez trois esprits hantés qui peuvent vous aider. Les orbes lâchées par les ennemis vous soignent, donnent armes et attaques énergétiques, et invoquent les formes guerrières des esprits libérés, qui transforment votre personnage et débloquent un nouvel arsenal.</desc>
+		<image>./images/Sengoku.jpg</image>
+		<rating>0.5</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sengoku2.zip</path>
+		<name>Sengoku 2</name>
+		<desc>Suite de Sengoku, ce deuxième opus vous remet dans la peau de deux héros de la rue pris dans une attaque surnaturelle par les forces mort-vivantes du maléfique Nobunaga de l'époque Sengoku — mais cette fois, le jeu vous fait voyager à travers plusieurs époques et lieux, du Japon féodal à l'Europe de la Seconde Guerre mondiale. Comme l'original, le jeu est un beat'em up 2D classique : traversez chaque stage en tuant tous les ennemis et battez le boss pour avancer. Nouveauté : les sabres comme armes par défaut, avec attaques hautes et basses, et une parade pour bloquer les attaques. Les orbes donnent des améliorations d'armes et des attaques énergétiques, et permettent de se transformer en l'un des trois esprits libérés dans le premier opus.</desc>
+		<image>./images/Sengoku 2.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19930409T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sengoku3.zip</path>
+		<name>Sengoku 3</name>
+		<desc>Troisième opus de la série Sengoku, ce nouveau volet vous oppose une fois encore aux forces mort-vivantes de Nobunaga, mais cette fois vous pouvez choisir librement parmi un groupe de personnages aux armes et capacités variées, et sélectionner le lieu (niveau) à attaquer dans l'ordre que vous voulez. Le système de combat est plus complexe, proche d'un jeu de combat classique : boutons d'attaque distincts, coups spéciaux à base de combinaisons directionnelles, combos et même une super jauge pour des super-coups dévastateurs. Plus de changements d'armes ou de transformations comme dans les précédents opus, mais vous pouvez acquérir différentes armes à distance et débloquer certains boss pour étoffer votre roster.</desc>
+		<image>./images/Sengoku 3.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>20011025T000000</releasedate>
+		<developer>Noise Factory</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./shocktr2.zip</path>
+		<name>Shock Troopers : 2nd Squad</name>
+		<desc>Choisissez parmi quatre personnages jouables aux méthodes d'attaque et power-ups uniques, traversez le niveau en détruisant tout ennemi sur votre route, et battez le boss en fin de zone. Après la première zone, vous devez choisir un chemin pour continuer. Ce deuxième opus de Shock Troopers introduit le verrouillage des tirs, les attaques au corps à corps et les manœuvres d'esquive pour une jouabilité plus flexible. En plus des quatre personnages, des modes d'attaque variés avec véhicules puissants et tirs spéciaux. Collectez les lettres qui forment des mots-clés pendant le jeu pour gagner un gros score.</desc>
+		<image>./images/Shock Troopers_ 2nd Squad.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19990624T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./socbrawl.zip</path>
+		<name>Soccer Brawl</name>
+		<desc>Les joueurs cybernétiques utilisent des tirs spéciaux et des phasers intégrés aux bras pour détruire les autres joueurs. Assurez-vous que votre jauge de puissance soit PLEINE avant d'employer ces tactiques brutales. Les deux stades, à enceinte magnétique, vous permettent de tirer ou de faire la passe... sur le mur ! Pas de fautes dans cette ligue, alors surveillez vos arrières ou vous serez pulvérisé par l'équipe adverse ! Voici le sport le plus avancé du monde du football... SOCCER BRAWL !</desc>
+		<image>./images/Soccer Brawl.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19920313T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./spinmast.zip</path>
+		<name>Spin Master</name>
+		<desc>Un docteur maléfique a enlevé Mary, l'amie de John et Tom, et leur a volé leur carte au trésor. Sauver Mary et récupérer tous les morceaux de la carte les emmène à travers 5 niveaux d'action Jump'n Shoot façon arcade. Plusieurs armes à récupérer : du yo-yo (l'arme standard) aux bombes, glaçons, missiles et plus encore. Chaque arme diffère en portée, fréquence de tir et puissance, et peut être tirée dans toutes les directions. Chaque arme a aussi une attaque chargée unique et une super-attaque (qui consomme une bombe-symbole). Vous pouvez aussi sauter sur les ennemis ou effectuer une attaque glissée.</desc>
+		<image>./images/Spin Master.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19940218T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>Data East</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./strhoop.zip</path>
+		<name>Street Slam</name>
+		<desc>Quelle équipe est la meilleure en 3-contre-3 ? Choisissez parmi dix pays pour le découvrir. Les tirs varient selon la distance. Faux dunk, désinvolture — une variété de techniques au choix ! Rapide ! Puissant ! Bougez votre corps sur du rap hip-hop. Quand la jauge de puissance atteint le max, le Super Dunk s'allume !</desc>
+		<image>./images/Street Hoop.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19941209T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sdodgeb.zip</path>
+		<name>Super Dodge Ball</name>
+		<desc>Super Dodgeball reprend le gameplay des autres jeux de la série avec quelques différences mineures. Vous contrôlez une équipe de 3 personnages (le leader ou celui qui a la balle) et devez vaincre une sélection d'autres équipes pour devenir champion. Toutes les équipes sont formées de personnages de l'univers Nekketsu Kunio Kun, représentant différents quartiers de Tokyo qui s'affrontent dans un parc d'attractions pour le titre suprême. Chaque personnage a ses stats et coups spéciaux uniques, qui dépendent maintenant d'une jauge de puissance chargeable en maintenant les deux boutons d'attaque.</desc>
+		<image>./images/Super Dodge Ball.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Tecmo</developer>
+		<publisher>Tecmo</publisher>
+		<genre>Sports / Dodgeball</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./ssideki4.zip</path>
+		<name>The Ultimate 11: SNK Football Championship</name>
+		<desc>Super Sidekicks 4, aussi connu sous le nom de The Ultimate 11: SNK Football Championship, est un jeu de foot retro arcade créé pour le système Neo Geo, et le quatrième opus de la populaire série Super Sidekicks. 80 équipes nationales réparties en 8 régions du globe. Chargez votre puissance en gardant la balle. Conservez votre dribble et défendez face aux interceptions adverses. Accumulez assez de puissance et tirez au but !</desc>
+		<image>./images/The Ultimate 11_ SNK Football Championship.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Football (Soccer)</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./svc.zip</path>
+		<name>SNK vs. Capcom : SVC Chaos</name>
+		<desc>SVC Chaos : SNK vs. Capcom sur Neo Geo est un jeu de combat opposant les guerriers des deux célèbres séries Street Fighter et King of Fighters. Mode arcade où l'on suit l'histoire de son héros, plus des modes versus, challenge et survival.</desc>
+		<image>./images/SVC Chaos_ SNK vs. Capcom.jpg</image>
+		<rating>0.9</rating>
+		<releasedate>20031113T000000</releasedate>
+		<developer>SNK Playmore</developer>
+		<publisher>SNK Playmore</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./irrmaze.zip</path>
+		<name>The Irritating Maze</name>
+		<desc>The Irritating Maze sur Neo Geo est un jeu où vous contrôlez une boule métallique à travers un labyrinthe. Le but : atteindre l'arrivée sans toucher les rebords électrifiés. Pour compliquer la tâche, les 3 parcours sont parsemés de pièges divers et le temps est limité.</desc>
+		<image>./images/The Irritating Maze.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Action / Labyrinth</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof94.zip</path>
+		<name>The King of Fighters '94</name>
+		<desc>The King of Fighters '94 marque l'histoire comme l'un des premiers jeux de combat à opposer des équipes de combattants en duels successifs. Chaque équipe compte trois combattants par joueur, le vainqueur étant celui qui élimine l'équipe adverse en premier. Chaque personnage actif peut charger une jauge "Art of Fighting" pour débloquer des Desperation Moves (DM), des coups très similaires aux Super Combos de Street Fighter. En solo contre l'ordi, battez les 8 équipes pour affronter le boss final Rugal Bernstein.</desc>
+		<image>./images/The King of Fighters _94.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19941001T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof95.zip</path>
+		<name>The King of Fighters '95</name>
+		<desc>Été 1995. Les combattants les plus coriaces du monde se rassemblent à nouveau pour la compétition suprême. Un casting stellaire dans la plus colossale conflagration de l'histoire ! Avec de terrifiants nouveaux défis, du chaos du combat émerge The King of Fighters '95 ! Vivez une nouvelle ère du jeu de combat avec le tout premier mode Team Edit ! Choisissez parmi 24 personnages ! Piochez dans une sélection généreuse pour créer la plus formidable équipe de pugilat de l'histoire. Composez votre équipe originale de 3 combattants en sélectionnant vos favoris !</desc>
+		<image>./images/The King of Fighters _95.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19950901T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof96.zip</path>
+		<name>The King of Fighters '96</name>
+		<desc>La série phare de SNK est de retour pour une nouvelle année. Beaucoup de changements de ce KOF prennent la forme d'améliorations graphiques, sonores, musicales et de sprites de personnages entièrement redessinés. Le gameplay évolue avec l'ajout des combos multi-coups Rush et de nouveaux coups pour pratiquement chaque personnage. Le scénario reçoit une grande attention avec la saga Orochi qui passe à la vitesse supérieure. Les autres fonctionnalités reprises du précédent opus incluent le choix entre le mode Team Fighting par défaut ou le style traditionnel Single Fighter, plus les modes Versus et Survival.</desc>
+		<image>./images/The King of Fighters _96.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19960927T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof97.zip</path>
+		<name>The King of Fighters '97</name>
+		<desc>Une nouvelle année, un nouveau KOF. Les ajouts de cette année prennent la forme de graphismes et sons légèrement améliorés, de nouveaux coups et d'un nouveau mode de jeu. Le gameplay est beaucoup plus narratif, avec des middle-boss qui changent selon l'équipe sélectionnée. Plusieurs fins spéciales s'affichent uniquement pour certaines combinaisons en Edit Team. Nouveaux personnages : la New Face Team, la Fatal Fury Outlaw Team (avec les débuts KOF de Blue Mary Ryan et Ryuji Yamazaki, et le retour de Billy Kane), et l'élève de Kyo, Shingo Yabuki. Au total, 29 personnages distincts.</desc>
+		<image>./images/The King of Fighters _97.jpg</image>
+		<rating>0.85</rating>
+		<releasedate>19970925T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof98.zip</path>
+		<name>The King of Fighters '98 : The Slugfest</name>
+		<desc>Pour tous les fans de King of Fighters, SNK propose l'opus KOF ultime ! Au total, 38 de vos combattants favoris parmi tous les personnages des versions '94 à '97. La nostalgique American Sports team, Lugal, ainsi que Heidern, Takuma, Saishu Kusanagi et d'autres personnages tant attendus sont de retour ! L'ultime réunion est sur le point de commencer dans The King of Fighters '98 !</desc>
+		<image>./images/The King of Fighters _98.jpg</image>
+		<rating>0.9</rating>
+		<releasedate>19980923T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof99.zip</path>
+		<name>The King of Fighters '99 : Millennium Battle</name>
+		<desc>Un nouveau héros et des rebondissements surprenants offrent une excitation incandescente ! C'est la saison du KOF ! Un nouveau chapitre de la saga commence ! Avec une histoire centrée sur le nouveau héros K' (K Prime), et un système de jeu revu opposant des équipes de 4 membres, KOF '99 fera grimper l'excitation au plafond. Le nouveau combat commence ici ! Avec K', six nouveaux personnages et deux clones de Kyo Kusanagi apparaissent comme personnages Edit Mode — soit un total impressionnant de 32 personnages au choix !</desc>
+		<image>./images/The King of Fighters _99_ Millennium Battle.jpg</image>
+		<rating>0.9</rating>
+		<releasedate>19990923T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof2000.zip</path>
+		<name>The King of Fighters 2000</name>
+		<desc>Dernier King of Fighters sorti par SNK avant la faillite, KOF 2000 étend l'histoire et le gameplay de The King of Fighters '99. Le tournoi de cette année est sponsorisé par les Ikari Warriors dans le but d'en apprendre plus sur l'organisation NESTS et de contrer les plans des agents potentiels NESTS K' et Maxima. Mais tout n'est pas aussi simple que d'habitude, et même les Ikari Warriors risquent d'être trahis de l'intérieur d'ici la fin du tournoi.</desc>
+		<image>./images/The King of Fighters 2000.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>20000101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof2001.zip</path>
+		<name>The King of Fighters 2001</name>
+		<desc>Dans ce huitième opus de la série King of Fighters, dix équipes s'affrontent à nouveau dans plusieurs pays pour déterminer le King of Fighters de l'année. Mais l'organisation NESTS se dresse encore sur la route des participants : ils ont déployé leur propre équipe de quatre combattants, menée par deux individus haut placés au sein de NESTS — un homme prétendant être le Zero original et Igniz, le CEO de NESTS. Le roster des personnages a une nouvelle fois été mis à jour.</desc>
+		<image>./images/The King of Fighters 2001.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>20020314T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof2002.zip</path>
+		<name>The King of Fighters 2002</name>
+		<desc>Deuxième dream match sans intrigue de la série The King of Fighters, ce jeu propose 39 personnages normaux et 5 personnages cachés, dont certains n'avaient plus été vus depuis KOF98. KOF 2002 propose également cinq personnages exclusifs aux Xbox, PS2 et/ou Dreamcast : Shingo Yabuki, King, Geese Howard, Iori "Riot of the Blood" et Leopold Goenitz. Le système de gameplay change aussi : le striker system et les équipes de quatre vues dans les trois précédents KOF sont supprimés. À leur place, les équipes old-school de trois combattants et l'Advanced System de KOF '97 et '98.</desc>
+		<image>./images/The King of Fighters 2002_ Challenge to Ultimate Battle.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>20021218T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kof2003.zip</path>
+		<name>The King of Fighters 2003</name>
+		<desc>Comme KOF 2002, ce jeu revient au format old-school 3-contre-3 utilisé de KOF '94 à KOF '98. Nouveauté qui peut dérouter les fans old-school : le nouveau système d'équipe interchangeable. Vous choisissez toujours trois personnages et leur ordre de combat avant un match, mais vous avez maintenant la possibilité de changer de personnage en plein match. Le changement est possible à tout moment, sauf quand deux coéquipiers ont déjà été éliminés et qu'il ne reste plus qu'un personnage en réserve.</desc>
+		<image>./images/The King of Fighters 2003.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>20040318T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./lastblad.zip</path>
+		<name>The Last Blade</name>
+		<desc>Choisissez parmi plusieurs personnages, chacun avec ses coups et attaques spéciales uniques. Chaque stage compte deux combats, le but étant de vider la jauge d'énergie de l'adversaire pour gagner — il faut le faire deux fois pour compléter le stage. En cas d'égalité, un troisième combat est joué. Si le temps imparti s'écoule, le joueur avec le plus d'énergie remporte le combat.</desc>
+		<image>./images/The Last Blade.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19980129T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./lastbld2.zip</path>
+		<name>The Last Blade 2</name>
+		<desc>The Last Blade 2: Heart of the Samurai est un jeu de combat 2D mettant en scène des personnages au style animé qui s'affrontent à coups de sabres, gourdins et même cannes à pêche. Ces personnages lâchent leurs coups spéciaux par des manipulations de stick en quart de cercle ou double demi-cercle, rappelant Street Fighter.</desc>
+		<image>./images/The Last Blade 2.jpg</image>
+		<rating>0.85</rating>
+		<releasedate>19990128T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./superspy.zip</path>
+		<name>The Super Spy</name>
+		<desc>Roy Heart a été missionné par la CIA pour neutraliser les terroristes qui ont pris le contrôle d'un gratte-ciel d'un grand constructeur automobile japonais. À coups de poings, de couteau ou de pistolet, utilisez les ascenseurs pour passer d'étage en étage et éliminer les terroristes qui tentent de vous abattre. Chaque arme a ses inconvénients : le pistolet n'a qu'un nombre limité de balles par vie, et le couteau perd en puissance à chaque utilisation. Pendant votre mission, gagnez des points d'expérience et libérez des otages, qui vous soigneront, répareront votre couteau, ou vous donneront une mitraillette. Certains étages se terminent par un boss, d'autres par un ascenseur. Vous devez atteindre le sommet pour affronter le chef.</desc>
+		<image>./images/The Super Spy.jpg</image>
+		<rating>0.45</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./tophuntr.zip</path>
+		<name>Top Hunter: Roddy &amp; Cathy</name>
+		<desc>Nettoyez les pirates de l'espace ! Époque : l'âge du colonialisme spatial. Les redoutables Klaptons sont en cavale, transformant les colonies paisibles en villes fantômes. À la recherche de la prime sur la tête des Klaptons arrivent les chasseurs de primes cosmiques RODDY et CATHY. Ces deux-là ont-ils ce qu'il faut pour sauver l'univers ? Sauront-ils travailler ensemble sans se disputer la prime ? Leur sort, et celui de l'univers libre, est ENTRE VOS MAINS — la légendaire équipe connue sous le nom de TOP HUNTER !</desc>
+		<image>./images/Top Hunter_ Roddy &amp; Cathy.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19940624T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Beat'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./twinspri.zip</path>
+		<name>Twinkle Star Sprites</name>
+		<desc>Shooter compétitif aux saveurs de Galaga, jeux de combat et Sailor Moon.</desc>
+		<image>./images/Twinkle Star Sprites.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19970131T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Vertical</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./viewpoin.zip</path>
+		<name>Viewpoint</name>
+		<desc>Viewpoint est un jeu en perspective orthographique top-down dans la tradition de Zaxxon. Les versions PlayStation et Saturn proposent des graphismes 3D rendus avec textures, contrairement aux autres versions qui utilisent principalement des polygones ombrés. À un ou deux joueurs (en hot-seat ou coopératif), contrôlez un vaisseau équipé d'un canon laser chargeable (maintenez le bouton de tir) pour un tir plus puissant. En plus de l'arme principale, trois armes spéciales : un mur de feu qui balaie l'écran en vague, une explosion de type nova, et un cercle de missiles à tête chercheuse verts et sphériques.</desc>
+		<image>./images/Viewpoint.jpg</image>
+		<rating>0.65</rating>
+		<releasedate>19921211T000000</releasedate>
+		<developer>Sammy Corporation</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up / Diagonal</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./wjammers.zip</path>
+		<name>Windjammers</name>
+		<desc>Windjammers s'inspire d'un sport réel appelé Saucer Tennis ou Frisbee Tennis. Vous et un adversaire vous affrontez dans une arène avec un filet bas au milieu. Marquez des points en lançant un disque dans les buts derrière le joueur adverse ou quand votre adversaire n'arrive pas à attraper le disque à temps. Deux mouvements : un lancer normal et un lob. En utilisant un quart de cercle, vous pouvez aussi donner de l'effet au lancer. Pour rattraper des disques difficiles, glissez pour vous déplacer plus vite. Six personnages au choix, avec des capacités et un terrain adaptés à leurs compétences. Une partie consiste en de courts sets de trente secondes. La partie est gagnée après deux sets gagnants ou en mort subite après deux égalités.</desc>
+		<image>./images/Windjammers.jpg</image>
+		<rating>0.7</rating>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./zedblade.zip</path>
+		<name>Zed Blade</name>
+		<desc>À un ou deux joueurs, choisissez parmi trois personnages aux vitesses de pilotage différentes, puis sélectionnez trois armes pour l'avant et l'arrière de votre vaisseau. Voyagez vers chaque planète du système solaire et battez les vaisseaux ennemis et le boss de fin de planète. Vos armes s'améliorent pendant le combat et vous pouvez collecter des HyperBombs pour infliger un maximum de dégâts. Contient une bande-son sympa rappelant la rave music du début des années 90.</desc>
+		<image>./images/Zed Blades.jpg</image>
+		<rating>0.75</rating>
+		<releasedate>19940913T000000</releasedate>
+		<developer>NMK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shoot'em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./zupapa.zip</path>
+		<name>Zupapa!</name>
+		<desc>Sortie en 2001 sur MVS, c'est essentiellement un puzzler / screen-cleaner aux graphismes lumineux et colorés et au gameplay simple.</desc>
+		<image>./images/Zupapa.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>20010901T000000</releasedate>
+		<developer>FACE</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./garou.zip</path>
+		<name>Garou: Mark of the Wolves</name>
+		<desc>Plusieurs années se sont écoulées depuis la défaite de Geese Howard face à Terry Bogard, jeune homme venu venger son père. Plutôt que de chercher à être sauvé après être tombé du balcon de son bureau, Geese a choisi de mourir, laissant derrière lui son jeune fils Rock. Terry a recueilli Rock et est devenu comme un grand frère pour lui, l'élevant tout au long de sa vie. Rock est maintenant adolescent, Terry a la trentaine, et tous deux sont sur le point de se retrouver dans un nouveau combat... Nouvelles têtes et anciens se rassemblent pour la plus grande bataille à ce jour !</desc>
+		<image>./images/Garou_ Mark of the Wolves.jpg</image>
+		<rating>0.95</rating>
+		<releasedate>20000225T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Versus</genre>
+		<players>1-2</players>
+		<favorite>true</favorite>
+	</game>
+	<game>
+		<path>./shocktro.zip</path>
+		<name>Shock Troopers</name>
+		<desc>Shock Troopers est un jeu 1-2 joueurs où vous choisissez l'un des 8 personnages, chacun avec sa propre attaque. Vous devez aussi choisir l'une des trois routes. L'objectif : atteindre la fin du niveau et battre le boss (généralement un énorme véhicule). Les caisses disséminées dans les niveaux peuvent être cassées pour révéler de nouvelles armes et des power-ups. Un mode équipe permet de sélectionner trois personnages, échangeables à la volée pendant le jeu — utile quand l'un d'eux est gravement blessé. Vous pouvez utiliser vos autres coéquipiers en attendant de trouver des bonus de vie.</desc>
+		<image>./images/Shock Troopers_ 2nd Squad.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19971111T000000</releasedate>
+		<developer>Saurus</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter / Run and Gun</genre>
+		<players>1-2</players>
+		<favorite>true</favorite>
+		<playcount>4</playcount>
+		<lastplayed>20260521T163951</lastplayed>
+	</game>
+	<game>
+		<path>./nitd.zip</path>
+		<name>Nightmare in the Dark</name>
+		<desc>Une vieille histoire d'une époque où l'on croyait encore à la sorcellerie. Dans un petit village reculé vivait un fossoyeur. Il menait une vie calme et solitaire dans un coin du cimetière, se tenant à l'écart des villageois à cause de son apparence très laide. Un jour, il découvrit que les tombes avaient été pillées et certains corps volés. Ne voulant pas que les villageois le découvrent, il décida d'éliminer les voleurs de tombes lui-même, patrouillant le cimetière chaque nuit. Cinq stages de cinq niveaux chacun, où vous lancez des boules de feu sur goules, fantômes, gobelins et zombies. À force de tirs, les ennemis s'embrasent en une boule de feu géante que vous pouvez lancer sur d'autres ennemis pour les tuer, puis récupérer le trésor restant avant de passer au niveau suivant. Le 5ème niveau se termine par un boss.</desc>
+		<image>./images/Nightmare in the Dark.jpg</image>
+		<rating>0.6</rating>
+		<releasedate>20010127T000000</releasedate>
+		<developer>AM Factory</developer>
+		<publisher>SNK</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+		<favorite>true</favorite>
+		<playcount>1</playcount>
+		<lastplayed>20260522T175139</lastplayed>
+	</game>
+	<game>
+		<path>./goalx3.zip</path>
+		<name>Goal! Goal! Goal!</name>
+		<desc>Un jeu de foot avec tous les bons ingrédients : technique, panache, passion et bien sûr, des BUTS ! 28 équipes nationales pour rivaliser dans un tournoi et devenir la meilleure nation footballistique du monde. Passez le tour préliminaire et affrontez l'élimination directe où l'échec n'est pas une option. Maintenez le bouton de tir jusqu'à remplir la jauge pour lâcher un SUPER SHOT dévastateur !</desc>
+		<image>./images/Goal Goal Goal.jpg</image>
+		<rating>0.5</rating>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Visco</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+		<favorite>true</favorite>
+		<playcount>1</playcount>
+		<lastplayed>20260522T200428</lastplayed>
+	</game>
+	<game>
+		<path>./nam1975.zip</path>
+		<name>NAM-1975</name>
+		<desc>Soldat seul ou à deux, traversez le Vietnam pour arrêter le scientifique et sa machine laser destructrice. Visez et abattez soldats, tanks, hélicoptères, jeeps et plus encore avec le viseur de votre mitrailleuse. Dans chaque zone, ramassez des armes plus puissantes (mitrailleuses, lance-flammes) à munitions limitées. Appuyez sur bas du joystick en courant pour faire une roulade et devenir invincible une seconde. À la fin de chaque zone, une série de boss (différents à chaque partie) vous attend. Cinématiques entre les zones avec dialogues digitalisés.</desc>
+		<image>./images/NAM-1975.jpg</image>
+		<rating>0.8</rating>
+		<releasedate>19910701T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter</genre>
+		<players>1-2</players>
+		<favorite>true</favorite>
+	</game>
+	<game>
+		<path>./trally.zip</path>
+		<name>Thrash Rally</name>
+		<desc>Thrash Rally est un jeu de course rythmé, similaire à Neo Drift Out et Overtop mais en vue de dessus. Participez à un Championnat du Monde ou disputez un Paris-Dakar complet. Contrôles simples : accélérer (boîte automatique), freiner et combinaison des deux pour un power drift, vous suivez un parcours préétabli. Dans le Championnat du Monde, chaque lieu se compose de stages distincts à terminer d'une traite. Le temps est strictement limité et vous recevez un bonus de temps en fin de section. Le mode Dakar est une longue piste sans arrêt. Le championnat se court en voitures de série, mais en mode Dakar vous pouvez aussi choisir un buggy, une moto tout-terrain ou un camion. Un classement global est tenu pendant la course, basé sur votre temps et non sur le nombre de voitures dépassées. En plus des adversaires, vous croiserez de l'eau, des animaux, des collines, des ponts, des buissons et divers obstacles.</desc>
+		<image>./images/Thrash Rally.jpg</image>
+		<rating>0.55</rating>
+		<releasedate>19911220T000000</releasedate>
+		<developer>ADK</developer>
+		<publisher>ADK</publisher>
+		<genre>Racing, Driving / Racing</genre>
+		<playcount>1</playcount>
+		<lastplayed>20260522T195752</lastplayed>
+	</game>
+	<game>
+		<path>./wakuwak7.zip</path>
+		<name>Waku Waku 7</name>
+		<desc>Les sept boules magiques Waku Waku ont resurgi, et les rares à connaître leur existence décident de s'affronter pour toutes les rassembler. S'ils parviennent à vaincre le puissant monstre prisonnier à l'intérieur, les boules exauceront le souhait du vainqueur. Le jeu a été conçu comme une parodie des séries d'animés en général : WW7 rassemble tous les clichés du genre et les fait s'affronter. Des chat-girls poilues aux elfes efféminés super-cool, en passant par les créatures mignonnes façon pokémon et les héros idiots et bruyants.</desc>
+		<image>./images/Waku Waku 7-01.jpg</image>
+		<rating>0.9</rating>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Sunsoft</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+		<playcount>1</playcount>
+		<lastplayed>20260522T195557</lastplayed>
+	</game>
+</gameList>

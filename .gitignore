@@ -1,0 +1,60 @@
+# ROMs — copyright, never commit
+*.zip
+*.7z
+*.n64
+*.z64
+*.v64
+*.smd
+*.md
+*.gen
+*.sms
+*.gg
+*.gba
+*.gb
+*.gbc
+*.nes
+*.fds
+*.sfc
+*.smc
+*.iso
+*.cue
+*.bin
+*.chd
+*.cdi
+*.gdi
+*.pbp
+*.cso
+*.32x
+
+# Save states, high scores, memory cards
+*.state*
+*.srm
+*.hi
+*.nv
+nvram/
+memcard/
+
+# Cache, system trash
+.DS_Store
+._*
+*.cache
+*.tmp
+*.bak
+*.bak.*
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+runcommand.log
+es_log.txt
+
+# Credentials (NEVER commit) — sanitized versions are committed instead
+**/scraper.cfg.local
+
+# Scraper hash files (regenerated)
+hash.csv
+
+# Large auto-downloaded artwork that should be re-fetched, not stored
+downloaded_images/
+covers-original/

@@ -1,0 +1,171 @@
+{
+  "version": "1.5",
+  "default_core_path": "",
+  "default_core_name": "",
+  "label_display_mode": 0,
+  "right_thumbnail_mode": 0,
+  "left_thumbnail_mode": 0,
+  "sort_mode": 2,
+  "items": [
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/cps3/jojoba.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/cps2/hsf2.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/cps1/ffight.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/ffight.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/cps1/nemo.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/cps1/mercs.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/cps1/sf2.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/cps1/ghouls.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/1941.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/jojo.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/sfiii.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/sfiii (1).zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/Street Fighter III - New Generation (US) [CP3000U0G - CAP-SF30A0] [N.A.].zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/sfiii3.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/sfiiiu.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/final_fight_arcade.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/ffight.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_name": "MAME 2003 (0.78)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toki.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-fbneo/fbneo_libretro.so",
+      "core_name": "FinalBurn Neo",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/toki.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_name": "MAME 2003 (0.78)",
+      "crc32": "",
+      "db_name": ""
+    },
+    {
+      "path": "/home/pi/RetroPie/roms/arcade/nbajam.zip",
+      "label": "",
+      "core_path": "/opt/retropie/libretrocores/lr-mame2003/mame2003_libretro.so",
+      "core_name": "MAME 2003 (0.78)",
+      "crc32": "",
+      "db_name": ""
+    }
+  ]
+}
